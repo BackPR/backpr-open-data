@@ -36,12 +36,12 @@
    "mediatype": "application/json",
    "title": "Youth program rules by state: childcare licensing, staff ratios, camps, background checks, medication and mandated reporting",
    "description": "Rules for childcare centers, camps and after-school programs in all 50 states and DC, summarized from official state sources and published copies of state law, with links to each source.",
-   "version": "2026.10",
-   "last_checked": "2026-10",
+   "version": "2026.12",
+   "last_checked": "2026-12",
    "records": 51,
    "page": "https://backpr.com/resources/states",
-   "checked_label": "October 2026",
-   "cite_as": "BackPR (2026). Youth program rules by state: childcare licensing, staff ratios, camps, background checks, medication and mandated reporting (version 2026.10, checked October 2026). https://backpr.com/data/state-rules.json. CC BY 4.0.",
+   "checked_label": "December 2026",
+   "cite_as": "BackPR (2026). Youth program rules by state: childcare licensing, staff ratios, camps, background checks, medication and mandated reporting (version 2026.12, checked December 2026). https://backpr.com/data/state-rules.json. CC BY 4.0.",
    "sources": [
     {
      "title": "State licensing rules, statutes and agency pages, and published copies of state law such as Cornell's Legal Information Institute, listed per record"
@@ -63,12 +63,12 @@
    "mediatype": "text/csv",
    "title": "Youth program rules by state: childcare licensing, staff ratios, camps, background checks, medication and mandated reporting",
    "description": "Rules for childcare centers, camps and after-school programs in all 50 states and DC, summarized from official state sources and published copies of state law, with links to each source.",
-   "version": "2026.10",
-   "last_checked": "2026-10",
+   "version": "2026.12",
+   "last_checked": "2026-12",
    "records": 51,
    "page": "https://backpr.com/resources/states",
-   "checked_label": "October 2026",
-   "cite_as": "BackPR (2026). Youth program rules by state: childcare licensing, staff ratios, camps, background checks, medication and mandated reporting (version 2026.10, checked October 2026). https://backpr.com/data/state-rules.json. CC BY 4.0.",
+   "checked_label": "December 2026",
+   "cite_as": "BackPR (2026). Youth program rules by state: childcare licensing, staff ratios, camps, background checks, medication and mandated reporting (version 2026.12, checked December 2026). https://backpr.com/data/state-rules.json. CC BY 4.0.",
    "sources": [
     {
      "title": "State licensing rules, statutes and agency pages, and published copies of state law such as Cornell's Legal Information Institute, listed per record"

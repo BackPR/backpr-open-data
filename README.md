@@ -47,11 +47,11 @@ Each dataset lists its sources, with notes on how it was made and what it doesn'
 Rules for childcare centers, camps and after-school programs in all 50 states and DC, summarized from official state sources and published copies of state law, with links to each source.
 
 - Files: [`data/state-rules.csv`](data/state-rules.csv), [`data/state-rules.json`](data/state-rules.json) (51 records)
-- Version 2026.10 · Last checked October 2026
+- Version 2026.12 · Last checked December 2026
 - Sources: State licensing rules, statutes and agency pages, and published copies of state law such as Cornell's Legal Information Institute, listed per record
 - Notes: General information, not legal advice. Rules change; confirm with the state agency. A blank (null) value means the rules don't set a single value for it or we couldn't confirm it from the sources.
 - Live copy: https://backpr.com/data/state-rules.json · Page on backpr.com: https://backpr.com/resources/states
-- Cite as: BackPR (2026). Youth program rules by state: childcare licensing, staff ratios, camps, background checks, medication and mandated reporting (version 2026.10, checked October 2026). https://backpr.com/data/state-rules.json. CC BY 4.0.
+- Cite as: BackPR (2026). Youth program rules by state: childcare licensing, staff ratios, camps, background checks, medication and mandated reporting (version 2026.12, checked December 2026). https://backpr.com/data/state-rules.json. CC BY 4.0.
 
 ### Registration software pricing index: what 56 platforms publish about price, fees and nonprofit terms
 

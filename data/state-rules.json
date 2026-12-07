@@ -2,14 +2,14 @@
  "name": "state-rules",
  "title": "Youth program rules by state: childcare licensing, staff ratios, camps, background checks, medication and mandated reporting",
  "description": "Rules for childcare centers, camps and after-school programs in all 50 states and DC, summarized from official state sources and published copies of state law, with links to each source.",
- "version": "2026.10",
- "last_checked": "2026-10",
+ "version": "2026.12",
+ "last_checked": "2026-12",
  "license": "CC-BY-4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "publisher": "BackPR",
  "page": "https://backpr.com/resources/states",
- "checked_label": "October 2026",
- "cite_as": "BackPR (2026). Youth program rules by state: childcare licensing, staff ratios, camps, background checks, medication and mandated reporting (version 2026.10, checked October 2026). https://backpr.com/data/state-rules.json. CC BY 4.0.",
+ "checked_label": "December 2026",
+ "cite_as": "BackPR (2026). Youth program rules by state: childcare licensing, staff ratios, camps, background checks, medication and mandated reporting (version 2026.12, checked December 2026). https://backpr.com/data/state-rules.json. CC BY 4.0.",
  "sources": [
   "State licensing rules, statutes and agency pages, and published copies of state law such as Cornell's Legal Information Institute, listed per record"
  ],
@@ -18,7 +18,7 @@
   {
    "state_code": "AL",
    "state": "Alabama",
-   "checked": "October 2026",
+   "checked": "December 2026",
    "page_url": "https://backpr.com/resources/states/alabama",
    "child_care": {
     "agency": "Alabama Department of Human Resources (DHR), Child Care Services Division, Office of Child Care Licensing",
@@ -79,7 +79,7 @@
     "everyone_must_report": false,
     "summary": "Listed roles must report, including day care workers and employees, K-12 school employees, teachers and school officials, social workers, health care workers, clergy and anyone called on to give aid or medical help to a child. Coaches and camp staff aren't named separately, but they may be covered by these roles. Under Act 2026-375 (effective October 1, 2026), the oral report to DHR or law enforcement is due immediately and a written report within 72 hours (Ala. Code §26-14-3).",
     "hotline": "No single statewide hotline is published; call your county DHR office or local law enforcement",
-    "hotline_url": "https://dhr.alabama.gov/child-abuse-neglect-reporting/",
+    "hotline_url": "https://dhr.alabama.gov/child-protective-services/child-abuse-neglect-reporting/",
     "url": "https://backpr.com/resources/states/alabama#reporting"
    },
    "unverified": [
@@ -126,7 +126,7 @@
     },
     {
      "label": "DHR instructions for child care comprehensive background checks",
-     "url": "https://dhr.alabama.gov/instructions-for-child-care-licensing-background-checks/",
+     "url": "https://dhr.alabama.gov/child-care/instructions-for-child-care-licensing-background-checks/",
      "topic": "backgroundChecks"
     },
     {
@@ -141,7 +141,7 @@
     },
     {
      "label": "DHR: Report child abuse and neglect",
-     "url": "https://dhr.alabama.gov/child-abuse-neglect-reporting/",
+     "url": "https://dhr.alabama.gov/child-protective-services/child-abuse-neglect-reporting/",
      "topic": "mandatedReporting"
     },
     {
@@ -164,7 +164,7 @@
   {
    "state_code": "AK",
    "state": "Alaska",
-   "checked": "October 2026",
+   "checked": "December 2026",
    "page_url": "https://backpr.com/resources/states/alaska",
    "child_care": {
     "agency": "Alaska Department of Health, Division of Public Assistance, Child Care Program Office (in Anchorage: Anchorage Health Department, Child Care Licensing)",
@@ -227,7 +227,8 @@
     "health.alaska.gov and dfcs.alaska.gov block automated access, so those agency pages (Child Care Program Office, OCS reporting page) could not be load-tested; the URLs come from search results on the official domains. The 1-800-478-4444 hotline and email are confirmed through search snippets of the official OCS pages, not by loading the pages directly.",
     "Alaska has posted proposed changes to 7 AAC 57 (including items from the Governor's Task Force on Child Care); we could not open the notices to confirm whether ratios or exemptions change. The ratios here are from the current official code on akleg.gov.",
     "Whether overnight youth camps need any state license or permit is not confirmed. The Department of Environmental Conservation says it oversees water, food, solid waste and wastewater at camps, but its page blocked automated access and it isn't clear how this applies to youth camps.",
-    "The child care center 'school age' band is 7 through 12; 5- and 6-year-olds use the kindergartner ratio (1:14) even when they attend school."
+    "The child care center 'school age' band is 7 through 12; 5- and 6-year-olds use the kindergartner ratio (1:14) even when they attend school.",
+    "Anchorage's licensure exemptions page (muni.org) no longer exists (404), and we couldn't find a replacement page. The exemptions listed here come from the state rule, 7 AAC 57.015."
    ],
    "sources": [
     {
@@ -242,7 +243,7 @@
     },
     {
      "label": "Anchorage Health Department Child Care Licensing",
-     "url": "https://www.muni.org/Departments/health/Childcare/Pages/default.aspx",
+     "url": "https://www.muni.org/departments/health_department/child_care/",
      "topic": "childCare"
     },
     {
@@ -426,7 +427,7 @@
   {
    "state_code": "AR",
    "state": "Arkansas",
-   "checked": "October 2026",
+   "checked": "December 2026",
    "page_url": "https://backpr.com/resources/states/arkansas",
    "child_care": {
     "agency": "Arkansas Department of Education, Office of Early Childhood (OEC), Child Care Licensing Unit",
@@ -562,7 +563,7 @@
   {
    "state_code": "CA",
    "state": "California",
-   "checked": "October 2026",
+   "checked": "December 2026",
    "page_url": "https://backpr.com/resources/states/california",
    "child_care": {
     "agency": "California Department of Social Services (CDSS), Community Care Licensing Division, Child Care Licensing Program",
@@ -1053,7 +1054,7 @@
   {
    "state_code": "DC",
    "state": "District of Columbia",
-   "checked": "October 2026",
+   "checked": "December 2026",
    "page_url": "https://backpr.com/resources/states/district-of-columbia",
    "child_care": {
     "agency": "Office of the State Superintendent of Education (OSSE), Division of Early Learning, Licensing and Compliance",
@@ -1173,7 +1174,7 @@
   {
    "state_code": "FL",
    "state": "Florida",
-   "checked": "October 2026",
+   "checked": "December 2026",
    "page_url": "https://backpr.com/resources/states/florida",
    "child_care": {
     "agency": "Florida Department of Children and Families (DCF), Child Care Regulation. Broward, Palm Beach, Pinellas and Sarasota counties license through their own local licensing agencies.",
@@ -1810,7 +1811,7 @@
   {
    "state_code": "IN",
    "state": "Indiana",
-   "checked": "October 2026",
+   "checked": "December 2026",
    "page_url": "https://backpr.com/resources/states/indiana",
    "child_care": {
     "agency": "Indiana Family and Social Services Administration (FSSA), Office of Early Childhood and Out-of-School Learning (OECOSL)",
@@ -1947,7 +1948,7 @@
   {
    "state_code": "IA",
    "state": "Iowa",
-   "checked": "October 2026",
+   "checked": "December 2026",
    "page_url": "https://backpr.com/resources/states/iowa",
    "child_care": {
     "agency": "Iowa Department of Health and Human Services (Iowa HHS), Child Care Licensing",
@@ -2203,7 +2204,7 @@
   {
    "state_code": "KY",
    "state": "Kentucky",
-   "checked": "October 2026",
+   "checked": "December 2026",
    "page_url": "https://backpr.com/resources/states/kentucky",
    "child_care": {
     "agency": "Kentucky Cabinet for Health and Family Services (CHFS): Office of Inspector General, Division of Regulated Child Care (licensing and inspections), with rules set by the Department for Community Based Services, Division of Child Care",
@@ -2305,13 +2306,13 @@
   {
    "state_code": "LA",
    "state": "Louisiana",
-   "checked": "October 2026",
+   "checked": "December 2026",
    "page_url": "https://backpr.com/resources/states/louisiana",
    "child_care": {
     "agency": "Louisiana Department of Education (LDOE), Licensing Division, under rules adopted by the Board of Elementary and Secondary Education (BESE Bulletin 137)",
     "agency_url": "https://doe.louisiana.gov/early-childhood/licensing",
     "licensing": "Any early learning center must be licensed by LDOE before it opens. A child day care center is any place that cares for seven or more unrelated children, without a parent present, on a regular basis for at least 12.5 hours in a 7-day week (transport time counts); this includes school-age programs that meet that test.",
-    "school_age_exemption": "State law exempts public and nonpublic schools serving kindergarten and up, camps (programs serving only children 5 and older that run only when school is out for summer or holidays, including Vacation Bible School), care given free of charge, registered family child day care homes, and 501(c) religious programs open no more than 24 hours a week (R.S. 17:407.35; LAC 28:CLXI.303). A private after-school program that charges a fee and meets the 7-children / 12.5-hours test needs a license.",
+    "school_age_exemption": "State law exempts grades kindergarten and up, prekindergarten programs attached to a public or nonpublic school serving kindergarten and up (these must still meet the child safety standards in R.S. 17:407.41), camps, registered family child day care homes, mother's day out programs, care given free of charge, parent-driven learning microschools and religious education activities. A \"camp\" is a program that serves only children 3 and older and runs only when school is out for summer or holidays; a Vacation Bible School, Bible camp or religious camp run by a 501(c) church or religious group, for any age; or a program that runs only an after-school or weekend extracurricular, academic, athletic, tutoring or other educational or enrichment program. Programs of a 501(c) religious group open no more than 24 hours a week are also not early learning centers (R.S. 17:407.33, 17:407.35; LAC 28:CLXI.303). A fee-charging after-school care program that meets the 7-children / 12.5-hours test and fits none of these exemptions needs a license.",
     "ratio_rule": "LAC 28:CLXI.1711 (BESE Bulletin 137)",
     "ratios": [
      {
@@ -2346,7 +2347,7 @@
     "camp_license": "yes",
     "agency": "Louisiana Department of Health, Office of Public Health (campsite sanitation permit)",
     "agency_url": null,
-    "summary": "Camps (programs serving only children 5 and older that run only when school is out) are exempt from child care licensing. Separately, the state Sanitary Code requires a permit from the state health officer to operate a campsite, and the definition covers youth camps and day camps; this permit covers sanitation, water, toilets and sleeping areas, not staffing or program rules (LAC 51:XVI.101, 501). A program that also serves children under 5 does not fit the camp exemption.",
+    "summary": "Camps are exempt from child care licensing. Under R.S. 17:407.33 a camp is a program that serves only children 3 and older and runs only when school is out; a 501(c) religious camp or Vacation Bible School for any age; or a program that runs only after-school or weekend extracurricular, academic, athletic or enrichment activities. Separately, the state Sanitary Code requires a permit from the state health officer to operate a campsite, and the definition covers youth camps and day camps; this permit covers sanitation, water, toilets and sleeping areas, not staffing or program rules (LAC 51:XVI.101, 501). A summer or holiday program that also serves children under 3 does not fit the camp exemption unless it is a 501(c) religious camp.",
     "url": "https://backpr.com/resources/states/louisiana#camps"
    },
    "background_checks": {
@@ -2368,7 +2369,8 @@
     "Louisiana Department of Education and Louisiana Department of Health websites (doe.louisiana.gov, bese.louisiana.gov, ldh.la.gov) blocked automated access during this check, so the LDOE licensing page URL could not be loaded and no LDH camp page URL is given. Bulletin 137 text was read from the Cornell LII mirror (latest amendment shown: Louisiana Register July 2024).",
     "Bulletin 137 is being revised: BESE adopted an emergency rule effective June 4, 2026 amending LAC 28:CLXI.103, 301 and 303 (definitions, licensure, exemptions), and 2025-2026 legislation (Act 409 of 2025; 2026 bills on licensing public pre-K) changes pre-K licensing. These appear to focus on prekindergarten; whether they change exemptions for camps or school-age programs was not confirmed.",
     "Children's Code Art. 609 shows an amendment by Acts 2026, No. 960, effective January 1, 2027; the content of that change was not reviewed.",
-    "No state background check requirement for license-exempt camps was found; not confirmed that none exists."
+    "No state background check requirement for license-exempt camps was found; not confirmed that none exists.",
+    "R.S. 17:407.33 and 17:407.35 were amended by Acts 2026, No. 587 (eff. June 1, 2026). R.S. 17:407.35 was also amended by Acts 2026, No. 885 (eff. June 8, 2026). Whether LAC 28:CLXI.303 has been updated to match, and how LDOE applies the after-school and weekend program part of the camp definition (which ends \"authorized by this Title\") to general after-school care, was not confirmed."
    ],
    "sources": [
     {
@@ -2461,7 +2463,7 @@
   {
    "state_code": "ME",
    "state": "Maine",
-   "checked": "October 2026",
+   "checked": "December 2026",
    "page_url": "https://backpr.com/resources/states/maine",
    "child_care": {
     "agency": "Maine Department of Health and Human Services, Office of Child and Family Services (OCFS), Children's Licensing and Investigation",
@@ -2882,7 +2884,7 @@
   {
    "state_code": "MI",
    "state": "Michigan",
-   "checked": "October 2026",
+   "checked": "December 2026",
    "page_url": "https://backpr.com/resources/states/michigan",
    "child_care": {
     "agency": "Michigan Department of Lifelong Education, Advancement, and Potential (MiLEAP), Child Care Licensing Bureau",
@@ -3025,7 +3027,7 @@
   {
    "state_code": "MN",
    "state": "Minnesota",
-   "checked": "October 2026",
+   "checked": "December 2026",
    "page_url": "https://backpr.com/resources/states/minnesota",
    "child_care": {
     "agency": "Minnesota Department of Children, Youth, and Families (DCYF), Licensing Division",
@@ -3400,7 +3402,7 @@
   {
    "state_code": "MT",
    "state": "Montana",
-   "checked": "October 2026",
+   "checked": "December 2026",
    "page_url": "https://backpr.com/resources/states/montana",
    "child_care": {
     "agency": "Montana Department of Public Health and Human Services (DPHHS), Early Childhood and Family Support Division, Child Care Licensing Program",
@@ -3536,7 +3538,7 @@
   {
    "state_code": "NE",
    "state": "Nebraska",
-   "checked": "October 2026",
+   "checked": "December 2026",
    "page_url": "https://backpr.com/resources/states/nebraska",
    "child_care": {
     "agency": "Nebraska Department of Health and Human Services (DHHS), Division of Public Health, Licensure Unit (Child Care Licensing)",
@@ -3649,13 +3651,13 @@
   {
    "state_code": "NV",
    "state": "Nevada",
-   "checked": "October 2026",
+   "checked": "November 2026",
    "page_url": "https://backpr.com/resources/states/nevada",
    "child_care": {
     "agency": "Nevada Division of Social Services (DSS), Child Care Licensing (CCL)",
     "agency_url": "https://www.dss.nv.gov/programs/child-care-licensing-ccl/",
-    "licensing": "A state license is required to care for more than four children who are not your relatives, or for whom you are paid, under NRS and NAC Chapter 432A. License types include family homes (up to 6 children), group homes (up to 12), child care centers (13 or more), out-of-school-time programs, accommodation facilities and institutions. Cities and counties may also require business licenses or special use permits.",
-    "school_age_exemption": null,
+    "licensing": "A state license is required to care for more than four children who are not your relatives, or for whom you are paid, under NRS and NAC Chapter 432A. License types include family homes (up to 6 children), group homes (up to 12), child care centers (13 or more), accommodation facilities and institutions. A county or city may run its own child care licensing instead of the state (NRS 432A.131), and cities and counties may also require business licenses or special use permits.",
+    "school_age_exemption": "Under NRS 432A.024, three kinds of school-age programs are not child care facilities: out-of-school-time programs (10 or more hours a week on a continuing basis, with structured, supervised activities for K-12 children before or after school, on weekends or during breaks; NRS 432A.0278), seasonal or temporary recreation programs (NRS 432A.029), and out-of-school recreation programs run by a city or county in a facility it owns, operates or leases (NRS 432A.0277). City and county programs need a permit from the Division instead of a license ($100 for 1 to 5 sites, valid 3 years), staff background checks and child abuse registry screening, a ratio of 1 staff member to 20 children, and two staff certified in first aid and CPR on site (NRS 432A.600 to 432A.640). DSS's own facility-types page still lists out-of-school-time programs, so ask DSS before you rely on the exclusion for a private program.",
     "ratio_rule": "NAC 432A.5205",
     "ratios": [
      {
@@ -3690,11 +3692,11 @@
     "camp_license": "no",
     "agency": null,
     "agency_url": null,
-    "summary": "We found no Nevada state license or permit specifically for youth day or overnight camps. 'Outdoor youth programs' are a separately licensed category under NAC 432A.630-.780, but those rules focus on clients' treatment plans and psychological oversight, not general recreation camps. A day camp serving school-age children 10 or more hours a week may count as an Out of School Time program under child care licensing, so check with DSS.",
+    "summary": "Nevada has no camp license. Camps that are seasonal or temporary recreation programs are not child care facilities (NRS 432A.024). That covers programs offered for a limited time, such as a sports camp, clinic or workshop, a sports league, a therapeutic program for children with disabilities, an arts and crafts workshop or a theater camp (NRS 432A.029). Each site must still have a complete first-aid kit, an emergency exit plan posted where people can see it, and at least one staff member or volunteer on site who is certified in first aid and CPR (NRS 432A.700). Each staff member needs a background check within 3 days of being hired and every 5 years after, plus a screening against the state child abuse and neglect registry (NRS 432A.710). The penalty is up to $500 for each failure to comply (NRS 432A.740). 'Outdoor youth programs' are a separate licensed category (NAC 432A.630 to 432A.780) for treatment-focused programs, not general recreation camps.",
     "url": "https://backpr.com/resources/states/nevada#camps"
    },
    "background_checks": {
-    "summary": "Every employee, and every resident or volunteer aged 18 or older (other than a parent of an enrolled child), must be fingerprinted within 24 hours of being hired or first being present, and again every five years. The state reviews criminal history and any substantiated child abuse or neglect reports (NAC 432A.200). New hires are entered in the Nevada Automated Background System (NABS). We found no state background check rule specific to camps.",
+    "summary": "Every employee, and every resident or volunteer aged 18 or older (other than a parent of an enrolled child), must be fingerprinted within 24 hours of being hired or first being present, and again every five years. The state reviews criminal history and any substantiated child abuse or neglect reports (NAC 432A.200). New hires are entered in the Nevada Automated Background System (NABS). Seasonal or temporary recreation programs, such as camps, must run a background check on each staff member within 3 days of hire and every 5 years, plus a child abuse and neglect registry screening (NRS 432A.710).",
     "url": "https://backpr.com/resources/states/nevada#background-checks"
    },
    "medication": {
@@ -3709,10 +3711,9 @@
     "url": "https://backpr.com/resources/states/nevada#reporting"
    },
    "unverified": [
-    "The Nevada Legislature's site (leg.state.nv.us, which hosts NRS and NAC) blocked our access with a Cloudflare challenge. NAC text comes from Cornell LII's copy, and NRS 432A (exemptions) and NRS 432B.220 (list of reporters and deadline) could not be read.",
+    "The Nevada Legislature's site (leg.state.nv.us, which hosts NRS and NAC) blocked our access with a Cloudflare challenge. NAC text comes from Cornell LII's copy and NRS 432A text from Justia's copy. NRS 432B.220 (list of reporters and deadline) could not be read.",
+    "Whether a private out-of-school-time program needs anything from DSS. NRS 432A.024 says it is not a child care facility, but DSS's facility-types page still lists it. Not confirmed.",
     "We couldn't confirm the reporting deadline under NRS 432B.220 or the exact list of required reporters.",
-    "We couldn't confirm which school-age, recreation or camp programs are exempt from child care licensing.",
-    "We couldn't confirm whether Nevada has any state camp licensing or permit. The health department sitemap showed no youth camp program, but that doesn't prove there is none.",
     "NAC 432A.376 doesn't mention written parent permission for medication. A separate rule may require it. Not confirmed.",
     "DPBH (dpbh.nv.gov) still hosts older child care licensing pages. DSS's own pages say DSS now manages child care licensing.",
     "After hours and on weekends, the DCFS page says to call local law enforcement for counties served by DCFS. The page lists no single statewide 24-hour number."
@@ -3742,6 +3743,51 @@
      "label": "DSS Child Care Licensing FAQs",
      "url": "https://www.dss.nv.gov/programs/child-care-licensing-ccl/ccl-faqs/",
      "topic": "childCare"
+    },
+    {
+     "label": "NRS 432A.024 (Justia copy of the Nevada Revised Statutes)",
+     "url": "https://law.justia.com/codes/nevada/chapter-432a/statute-432a-024/",
+     "topic": "childCare"
+    },
+    {
+     "label": "NRS 432A.0277 (Justia copy of the Nevada Revised Statutes)",
+     "url": "https://law.justia.com/codes/nevada/chapter-432a/statute-432a-0277/",
+     "topic": "childCare"
+    },
+    {
+     "label": "NRS 432A.0278 (Justia copy of the Nevada Revised Statutes)",
+     "url": "https://law.justia.com/codes/nevada/chapter-432a/statute-432a-0278/",
+     "topic": "childCare"
+    },
+    {
+     "label": "NRS 432A.600 (Justia copy of the Nevada Revised Statutes)",
+     "url": "https://law.justia.com/codes/nevada/chapter-432a/statute-432a-600/",
+     "topic": "childCare"
+    },
+    {
+     "label": "NRS 432A.131 (Justia copy of the Nevada Revised Statutes)",
+     "url": "https://law.justia.com/codes/nevada/chapter-432a/statute-432a-131/",
+     "topic": "childCare"
+    },
+    {
+     "label": "NRS 432A.029 (Justia copy of the Nevada Revised Statutes)",
+     "url": "https://law.justia.com/codes/nevada/chapter-432a/statute-432a-029/",
+     "topic": "camps"
+    },
+    {
+     "label": "NRS 432A.700 (Justia copy of the Nevada Revised Statutes)",
+     "url": "https://law.justia.com/codes/nevada/chapter-432a/statute-432a-700/",
+     "topic": "camps"
+    },
+    {
+     "label": "NRS 432A.710 (Justia copy of the Nevada Revised Statutes)",
+     "url": "https://law.justia.com/codes/nevada/chapter-432a/statute-432a-710/",
+     "topic": "camps"
+    },
+    {
+     "label": "NRS 432A.740 (Justia copy of the Nevada Revised Statutes)",
+     "url": "https://law.justia.com/codes/nevada/chapter-432a/statute-432a-740/",
+     "topic": "camps"
     },
     {
      "label": "NAC Chapter 432A index, including Outdoor Youth Programs (Cornell LII)",
@@ -3778,7 +3824,7 @@
   {
    "state_code": "NH",
    "state": "New Hampshire",
-   "checked": "October 2026",
+   "checked": "December 2026",
    "page_url": "https://backpr.com/resources/states/new-hampshire",
    "child_care": {
     "agency": "New Hampshire Department of Health and Human Services (DHHS), Child Care Licensing Unit (CCLU)",
@@ -3903,7 +3949,7 @@
   {
    "state_code": "NJ",
    "state": "New Jersey",
-   "checked": "October 2026",
+   "checked": "December 2026",
    "page_url": "https://backpr.com/resources/states/new-jersey",
    "child_care": {
     "agency": "New Jersey Department of Children and Families (DCF), Office of Licensing",
@@ -4018,7 +4064,7 @@
   {
    "state_code": "NM",
    "state": "New Mexico",
-   "checked": "October 2026",
+   "checked": "December 2026",
    "page_url": "https://backpr.com/resources/states/new-mexico",
    "child_care": {
     "agency": "New Mexico Early Childhood Education and Care Department (ECECD), Child Care Services Bureau, Regulatory Oversight Unit",
@@ -4128,7 +4174,7 @@
   {
    "state_code": "NY",
    "state": "New York",
-   "checked": "October 2026",
+   "checked": "December 2026",
    "page_url": "https://backpr.com/resources/states/new-york",
    "child_care": {
     "agency": "New York State Office of Children and Family Services (OCFS), Division of Child Care Services; in New York City, child care centers for children under 6 are permitted by the NYC Department of Health and Mental Hygiene",
@@ -4258,7 +4304,7 @@
   {
    "state_code": "NC",
    "state": "North Carolina",
-   "checked": "October 2026",
+   "checked": "December 2026",
    "page_url": "https://backpr.com/resources/states/north-carolina",
    "child_care": {
     "agency": "North Carolina Department of Health and Human Services, Division of Child Development and Early Education (DCDEE)",
@@ -4384,7 +4430,7 @@
   {
    "state_code": "ND",
    "state": "North Dakota",
-   "checked": "October 2026",
+   "checked": "December 2026",
    "page_url": "https://backpr.com/resources/states/north-dakota",
    "child_care": {
     "agency": "North Dakota Department of Health and Human Services (HHS), Early Childhood Licensing",
@@ -4484,7 +4530,7 @@
   {
    "state_code": "OH",
    "state": "Ohio",
-   "checked": "October 2026",
+   "checked": "December 2026",
    "page_url": "https://backpr.com/resources/states/ohio",
    "child_care": {
     "agency": "Ohio Department of Children and Youth (DCY)",
@@ -4620,7 +4666,7 @@
   {
    "state_code": "OK",
    "state": "Oklahoma",
-   "checked": "October 2026",
+   "checked": "December 2026",
    "page_url": "https://backpr.com/resources/states/oklahoma",
    "child_care": {
     "agency": "Oklahoma Human Services (OKDHS), Child Care Services – Licensing",
@@ -4725,7 +4771,7 @@
   {
    "state_code": "OR",
    "state": "Oregon",
-   "checked": "October 2026",
+   "checked": "December 2026",
    "page_url": "https://backpr.com/resources/states/oregon",
    "child_care": {
     "agency": "Oregon Department of Early Learning and Care (DELC), Child Care Licensing Division",
@@ -5109,7 +5155,7 @@
   {
    "state_code": "SC",
    "state": "South Carolina",
-   "checked": "October 2026",
+   "checked": "December 2026",
    "page_url": "https://backpr.com/resources/states/south-carolina",
    "child_care": {
     "agency": "South Carolina Department of Social Services (DSS), Division of Early Care and Education – Child Care Licensing",
@@ -5205,7 +5251,7 @@
   {
    "state_code": "SD",
    "state": "South Dakota",
-   "checked": "October 2026",
+   "checked": "December 2026",
    "page_url": "https://backpr.com/resources/states/south-dakota",
    "child_care": {
     "agency": "South Dakota Department of Social Services (DSS), Office of Licensing and Accreditation – Child Care Licensing",
@@ -5324,7 +5370,7 @@
   {
    "state_code": "TN",
    "state": "Tennessee",
-   "checked": "October 2026",
+   "checked": "December 2026",
    "page_url": "https://backpr.com/resources/states/tennessee",
    "child_care": {
     "agency": "Tennessee Department of Human Services (TDHS), Child Care Services",
@@ -5430,7 +5476,7 @@
   {
    "state_code": "TX",
    "state": "Texas",
-   "checked": "October 2026",
+   "checked": "December 2026",
    "page_url": "https://backpr.com/resources/states/texas",
    "child_care": {
     "agency": "Texas Health and Human Services Commission (HHSC), Child Care Regulation",
@@ -5560,7 +5606,7 @@
   {
    "state_code": "UT",
    "state": "Utah",
-   "checked": "October 2026",
+   "checked": "December 2026",
    "page_url": "https://backpr.com/resources/states/utah",
    "child_care": {
     "agency": "Utah Department of Health and Human Services, Division of Licensing and Background Checks (DLBC), Office of Licensing - Child Care",
@@ -5697,7 +5743,7 @@
   {
    "state_code": "VT",
    "state": "Vermont",
-   "checked": "October 2026",
+   "checked": "December 2026",
    "page_url": "https://backpr.com/resources/states/vermont",
    "child_care": {
     "agency": "Vermont Department for Children and Families (DCF), Child Development Division (CDD), Child Care Licensing",
@@ -5818,7 +5864,7 @@
   {
    "state_code": "VA",
    "state": "Virginia",
-   "checked": "October 2026",
+   "checked": "December 2026",
    "page_url": "https://backpr.com/resources/states/virginia",
    "child_care": {
     "agency": "Virginia Department of Education (VDOE), child care licensing under State Board of Education regulations",
@@ -5955,7 +6001,7 @@
   {
    "state_code": "WA",
    "state": "Washington",
-   "checked": "October 2026",
+   "checked": "December 2026",
    "page_url": "https://backpr.com/resources/states/washington",
    "child_care": {
     "agency": "Washington State Department of Children, Youth, and Families (DCYF)",
@@ -6365,7 +6411,7 @@
   {
    "state_code": "WY",
    "state": "Wyoming",
-   "checked": "October 2026",
+   "checked": "December 2026",
    "page_url": "https://backpr.com/resources/states/wyoming",
    "child_care": {
     "agency": "Wyoming Department of Family Services (DFS), Child Care Licensing",

@@ -3,12 +3,12 @@
  "title": "Licensed youth program directory statistics: centers, after-school programs and camps by state",
  "description": "Live counts of the childcare centers, school-age (after-school) programs, camps and youth programs listed in BackPR's program finder, by state and program type, from official state and local licensing data. One record per state with listings; refreshed daily, and each file shows its update date.",
  "version": "live",
- "last_checked": "2026-11-30",
+ "last_checked": "2026-12-07",
  "license": "CC-BY-4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "publisher": "BackPR",
  "page": "https://backpr.com/find",
- "cite_as": "BackPR (2026). Licensed youth program directory statistics (live data, updated 2026-11-30). https://backpr.com/data/finder-directory-stats.json. CC BY 4.0.",
+ "cite_as": "BackPR (2026). Licensed youth program directory statistics (live data, updated 2026-12-07). https://backpr.com/data/finder-directory-stats.json. CC BY 4.0.",
  "sources": [
   "Each state's official licensing or program data, as listed on each state's finder page"
  ],
@@ -17,12 +17,12 @@
   {
    "state_code": "AK",
    "state": "Alaska",
-   "total": 98,
-   "centers": 98,
+   "total": 104,
+   "centers": 104,
    "school_age": 0,
    "camps": 0,
    "youth_programs": 0,
-   "updated": "2026-11-30",
+   "updated": "2026-12-07",
    "finder_url": "https://backpr.com/find/alaska"
   },
   {
@@ -33,7 +33,7 @@
    "school_age": 0,
    "camps": 0,
    "youth_programs": 0,
-   "updated": "2026-11-29",
+   "updated": "2026-12-06",
    "finder_url": "https://backpr.com/find/arizona"
   },
   {
@@ -61,23 +61,23 @@
   {
    "state_code": "CO",
    "state": "Colorado",
-   "total": 3235,
-   "centers": 2146,
-   "school_age": 956,
+   "total": 3233,
+   "centers": 2151,
+   "school_age": 949,
    "camps": 122,
    "youth_programs": 11,
-   "updated": "2026-11-29",
+   "updated": "2026-12-06",
    "finder_url": "https://backpr.com/find/colorado"
   },
   {
    "state_code": "CT",
    "state": "Connecticut",
-   "total": 1878,
-   "centers": 1365,
+   "total": 1880,
+   "centers": 1367,
    "school_age": 0,
    "camps": 513,
    "youth_programs": 0,
-   "updated": "2026-11-30",
+   "updated": "2026-12-07",
    "finder_url": "https://backpr.com/find/connecticut"
   },
   {
@@ -94,12 +94,12 @@
   {
    "state_code": "DC",
    "state": "District of Columbia",
-   "total": 355,
-   "centers": 355,
+   "total": 347,
+   "centers": 347,
    "school_age": 0,
    "camps": 0,
    "youth_programs": 0,
-   "updated": "2026-11-30",
+   "updated": "2026-12-07",
    "finder_url": "https://backpr.com/find/district-of-columbia"
   },
   {
@@ -154,7 +154,7 @@
    "school_age": 0,
    "camps": 0,
    "youth_programs": 0,
-   "updated": "2026-11-30",
+   "updated": "2026-12-07",
    "finder_url": "https://backpr.com/find/kentucky"
   },
   {
@@ -165,18 +165,18 @@
    "school_age": 669,
    "camps": 0,
    "youth_programs": 0,
-   "updated": "2026-11-30",
+   "updated": "2026-12-07",
    "finder_url": "https://backpr.com/find/maryland"
   },
   {
    "state_code": "MA",
    "state": "Massachusetts",
-   "total": 3030,
-   "centers": 3030,
+   "total": 3042,
+   "centers": 3042,
    "school_age": 0,
    "camps": 0,
    "youth_programs": 0,
-   "updated": "2026-11-30",
+   "updated": "2026-12-07",
    "finder_url": "https://backpr.com/find/massachusetts"
   },
   {
@@ -187,7 +187,7 @@
    "school_age": 0,
    "camps": 0,
    "youth_programs": 0,
-   "updated": "2026-11-30",
+   "updated": "2026-12-07",
    "finder_url": "https://backpr.com/find/michigan"
   },
   {
@@ -198,7 +198,7 @@
    "school_age": 0,
    "camps": 0,
    "youth_programs": 0,
-   "updated": "2026-11-30",
+   "updated": "2026-12-07",
    "finder_url": "https://backpr.com/find/minnesota"
   },
   {
@@ -264,18 +264,18 @@
    "school_age": 755,
    "camps": 0,
    "youth_programs": 0,
-   "updated": "2026-11-30",
+   "updated": "2026-12-07",
    "finder_url": "https://backpr.com/find/new-jersey"
   },
   {
    "state_code": "NY",
    "state": "New York",
-   "total": 7616,
-   "centers": 4326,
-   "school_age": 3290,
+   "total": 7640,
+   "centers": 4337,
+   "school_age": 3303,
    "camps": 0,
    "youth_programs": 0,
-   "updated": "2026-11-30",
+   "updated": "2026-12-07",
    "finder_url": "https://backpr.com/find/new-york"
   },
   {
@@ -297,7 +297,7 @@
    "school_age": 241,
    "camps": 179,
    "youth_programs": 0,
-   "updated": "2026-11-29",
+   "updated": "2026-12-07",
    "finder_url": "https://backpr.com/find/ohio"
   },
   {
@@ -319,7 +319,7 @@
    "school_age": 0,
    "camps": 0,
    "youth_programs": 0,
-   "updated": "2026-11-30",
+   "updated": "2026-12-07",
    "finder_url": "https://backpr.com/find/pennsylvania"
   },
   {
@@ -341,7 +341,7 @@
    "school_age": 0,
    "camps": 0,
    "youth_programs": 0,
-   "updated": "2026-11-30",
+   "updated": "2026-12-07",
    "finder_url": "https://backpr.com/find/tennessee"
   },
   {
@@ -363,7 +363,7 @@
    "school_age": 145,
    "camps": 0,
    "youth_programs": 0,
-   "updated": "2026-11-30",
+   "updated": "2026-12-07",
    "finder_url": "https://backpr.com/find/utah"
   },
   {
@@ -374,7 +374,7 @@
    "school_age": 122,
    "camps": 0,
    "youth_programs": 0,
-   "updated": "2026-11-30",
+   "updated": "2026-12-07",
    "finder_url": "https://backpr.com/find/vermont"
   },
   {
@@ -385,7 +385,7 @@
    "school_age": 0,
    "camps": 21,
    "youth_programs": 0,
-   "updated": "2026-11-30",
+   "updated": "2026-12-07",
    "finder_url": "https://backpr.com/find/virginia"
   },
   {
@@ -396,7 +396,7 @@
    "school_age": 643,
    "camps": 0,
    "youth_programs": 0,
-   "updated": "2026-11-29",
+   "updated": "2026-12-06",
    "finder_url": "https://backpr.com/find/washington"
   },
   {
@@ -407,7 +407,7 @@
    "school_age": 568,
    "camps": 0,
    "youth_programs": 0,
-   "updated": "2026-11-30",
+   "updated": "2026-12-07",
    "finder_url": "https://backpr.com/find/wisconsin"
   },
   {
