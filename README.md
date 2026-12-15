@@ -1,13 +1,15 @@
 # BackPR open data for US youth programs
 
+[![CI](https://github.com/BackPR/backpr-open-data/actions/workflows/ci.yml/badge.svg)](https://github.com/BackPR/backpr-open-data/actions/workflows/ci.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23577823.svg)](https://doi.org/10.5281/zenodo.23577823)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-Reference data on camps, after-school programs, childcare and youth sports in the United States, compiled by [BackPR](https://backpr.com), a company that makes registration and payments software for youth programs. Each dataset names its sources, and the data is free to use under CC BY 4.0.
+Reference data on camps, after-school programs, childcare and youth sports in the United States, compiled by [BackPR](https://backpr.com), a company that makes registration and payments software for youth programs. Each dataset names its sources, and the data is free to use under CC BY 4.0. The repository also has an open-source (MIT) Python library, command line and MCP server for asking questions of the data.
 
 - **State rules** for all 50 states and DC: childcare licensing, staff ratios, camp licensing, background checks, medication and mandated child abuse reporting, with links to the official sources
 - **A registration software pricing index:** what 56 platforms publish about price, fees and nonprofit terms
 - **Youth and community nonprofits by state**, counted from IRS records
+- **Child care costs** by state and county, from the U.S. Department of Labor, and **licensed child care seats** for the states that publish them
 - **An index of free templates for youth program forms**, written by BackPR
 - **Counts of the licensed programs listed in BackPR's program finder**, by state, from state and local licensing data
 
@@ -15,7 +17,43 @@ BackPR competes with the companies in the pricing index, so we left BackPR out o
 
 The latest versions are listed at **[backpr.com/ai](https://backpr.com/ai)**. This repository is updated from backpr.com every Monday, and each dataset below shows its version and the date we last checked it.
 
-## Use the data
+## Quick start
+
+With [uv](https://docs.astral.sh/uv/) installed, ask a question from the command line. Nothing to set up, and the data comes with it:
+
+```bash
+uvx --from git+https://github.com/BackPR/backpr-open-data backpr-data staff TX school_age 60
+```
+
+```text
+Texas, 60 children (school_age): 3 staff, at 1 adult per 26 children
+Rule: 26 TAC §746.1601 (ratios) and §746.1609 (maximum group size); ...
+Source: https://backpr.com/resources/states/texas#ratios (checked December 2026)
+```
+
+Other commands: `rules TX camps`, `compare 4_year_olds TX CA NY`, `cost TX Travis` and `datasets`. Add `--json` before the command for JSON.
+
+From Python (3.10 or newer, no dependencies):
+
+```bash
+pip install git+https://github.com/BackPR/backpr-open-data
+```
+
+```python
+import backpr_open_data as bod
+
+bod.staff_needed("Texas", "school_age", 60)["staff_needed"]   # 3
+bod.states_where(camp_license="no")                           # states with no statewide camp license
+bod.child_care_cost("TX", "Travis")["weekly_prices"]
+```
+
+Where a state's ratio isn't confirmed, the answer is `None`, never a guess.
+
+You can also connect [an AI assistant](#ask-an-ai-assistant-about-this-data), including one that works offline.
+
+**Who it's for:** people building licensing, scheduling or budgeting tools for child care and camps, researchers and journalists comparing states, and program directors who need a rule and its source.
+
+## Use the files
 
 CSV and JSON files are in [`data/`](data/). [`data/datapackage.json`](data/datapackage.json) is a machine-readable index of the files, with each one's version, date, sources, license and citation (in the Frictionless Data Package format).
 
@@ -157,15 +195,50 @@ Server address: `https://backpr.com/ai/mcp` (listed in the [official MCP Registr
   { "servers": { "backpr-data": { "type": "http", "url": "https://backpr.com/ai/mcp" } } }
   ```
 
+- **Codex:**
+
+  ```bash
+  codex mcp add backpr-data --url https://backpr.com/ai/mcp
+  ```
+
+### Run it on your own computer
+
+This repository has its own MCP server. It reads the data files that come with it, makes no network requests once installed, and its source is in [`src/backpr_open_data/mcp_server.py`](src/backpr_open_data/mcp_server.py). Add it to Codex:
+
+```bash
+codex mcp add youth-data -- uvx --from git+https://github.com/BackPR/backpr-open-data backpr-data mcp
+```
+
+Or, in any client that uses a JSON config:
+
+```json
+{
+  "mcpServers": {
+    "youth-data": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/BackPR/backpr-open-data", "backpr-data", "mcp"]
+    }
+  }
+}
+```
+
+Its tools: `get_state_rules`, `calculate_staff_needed`, `compare_ratios`, `find_states`, `get_child_care_cost`, `get_child_care_capacity`, `count_youth_nonprofits`, `find_registration_software` and `list_datasets`.
+
+### The hosted server
+
 The registration software tool answers only from the pricing index, which doesn't include BackPR.
 
 Try asking: "What are the staff ratios for childcare centers in Texas?", "Which states require everyone to report child abuse?" or "Does a day camp in Texas need a license?"
 
-The server has 10 tools: `get_state_rules`, `list_states_by_rule`, `calculate_staff_needed`, `find_registration_software`, `find_programs`, `get_directory_stats`, `find_template`, `search_backpr`, `list_datasets` and `about_backpr`. Details: [backpr.com/ai](https://backpr.com/ai).
+The hosted server has 10 tools: `get_state_rules`, `list_states_by_rule`, `calculate_staff_needed`, `find_registration_software`, `find_programs`, `get_directory_stats`, `find_template`, `search_backpr`, `list_datasets` and `about_backpr`. Details: [backpr.com/ai](https://backpr.com/ai).
+
+## Contributing
+
+Code, tests, documentation and data corrections are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md), the [roadmap](ROADMAP.md) and the [open issues](https://github.com/BackPR/backpr-open-data/issues).
 
 ## License and citation
 
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): free to use, share and adapt, including commercially, as long as you credit BackPR and link to the source. The license covers BackPR's compilation and summaries. Text quoted from companies' websites stays theirs, and the linked state sources have their own terms.
+The code is under the [MIT License](LICENSE-CODE). The data is under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): free to use, share and adapt, including commercially, as long as you credit BackPR and link to the source. The license covers BackPR's compilation and summaries. Text quoted from companies' websites stays theirs, and the linked state sources have their own terms.
 
 Each dataset above has its own citation line. To cite the whole collection:
 
@@ -176,5 +249,5 @@ That DOI always points to the newest version. To cite a fixed snapshot, use the 
 ## Notes
 
 - The state rules are general information, not legal advice. They summarize state law and state agency rules; cities and counties can add their own. Each record links to the state's official sources and to the exact section on backpr.com (for example https://backpr.com/resources/states/texas#ratios). Confirm requirements with your state licensing agency.
-- Found an error? Email support@backpr.com. We'll check it, and if we got it wrong, we'll fix it and note the change on [backpr.com/changes](https://backpr.com/changes).
-- Please don't send corrections as pull requests: the files here are copied from backpr.com, so changes made here would be overwritten.
+- Found an error? [Open a data correction](https://github.com/BackPR/backpr-open-data/issues/new?template=data-correction.yml) with a link to the official source, or email support@backpr.com. We'll check it, and if we got it wrong, we'll fix it and note the change on [backpr.com/changes](https://backpr.com/changes).
+- Please don't edit the files in `data/` in a pull request: they're copied from backpr.com every Monday, so the change would be overwritten. Open a correction instead, and it's fixed at the source.
