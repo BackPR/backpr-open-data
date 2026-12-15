@@ -1,0 +1,13 @@
+name: Idea
+description: A question the data should answer, or a dataset you need
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to find out or build?
+    validations: { required: true }
+  - type: input
+    id: source
+    attributes:
+      label: Do you know of a public source for it?

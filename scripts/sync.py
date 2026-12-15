@@ -75,7 +75,8 @@ def datasets_markdown(pkg):
             status = f"Version {r['version']} · Last checked {readable(r['last_checked'])}"
             records = f"{r.get('records')} records"
         lines += [f"### {r['title']}", "", r["description"], ""]
-        lines.append(f"- Files: [`data/{base}.csv`](data/{base}.csv), [`data/{base}.json`](data/{base}.json) ({records})")
+        files = ", ".join(f"[`data/{base}.{ext}`](data/{base}.{ext})" for ext in ("csv", "json"))
+        lines.append(f"- Files: {files} ({records})")
         lines.append(f"- {status}")
         if r.get("sources"):
             lines.append("- Sources: " + "; ".join(src["title"] for src in r["sources"]))

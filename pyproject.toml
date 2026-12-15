@@ -1,0 +1,46 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "backpr-open-data"
+version = "0.1.0"
+description = "Python library, command line and offline MCP server for open data on US youth programs: state childcare and camp rules, staff ratios, child care costs and nonprofits."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT AND CC-BY-4.0"
+license-files = ["LICENSE", "LICENSE-CODE"]
+authors = [{ name = "BackPR", email = "support@backpr.com" }]
+keywords = ["childcare", "summer-camp", "after-school", "open-data", "regulations", "mcp", "staff-ratios"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.scripts]
+backpr-data = "backpr_open_data.cli:main"
+
+[project.urls]
+Homepage = "https://backpr.com/ai"
+Repository = "https://github.com/BackPR/backpr-open-data"
+Issues = "https://github.com/BackPR/backpr-open-data/issues"
+Changelog = "https://github.com/BackPR/backpr-open-data/blob/main/CHANGELOG.md"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/backpr_open_data"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"data" = "backpr_open_data/_data"
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "data", "tests", "README.md", "LICENSE", "LICENSE-CODE", "CHANGELOG.md", "CITATION.cff"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

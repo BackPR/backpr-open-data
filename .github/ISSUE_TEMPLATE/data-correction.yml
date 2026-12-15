@@ -1,0 +1,21 @@
+name: Data correction
+description: A rule, number or link in the data is wrong or out of date
+labels: ["data"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Dataset and state or platform
+      placeholder: State rules, Texas, school-age ratio
+    validations: { required: true }
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What does it say now, and what should it say?
+    validations: { required: true }
+  - type: input
+    id: source
+    attributes:
+      label: Link to the official source
+      description: A statute, a rule, the agency's page or the company's own page.
+    validations: { required: true }
