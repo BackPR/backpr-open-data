@@ -13,21 +13,21 @@
   "technical_report_date": "September 2024",
   "dataset_updated": "2025-12-09"
  },
- "cite_as": "BackPR (2026). Child care cost by county, from the U.S. Department of Labor Women's Bureau National Database of Childcare Prices (2022 data). https://backpr.com/data/child-care-cost-by-county.json. CC BY 4.0.",
+ "cite_as": "BackPR (2026). Childcare cost by county, from the U.S. Department of Labor Women's Bureau National Database of Childcare Prices (2022 data). https://backpr.com/data/child-care-cost-by-county.json. CC BY 4.0.",
  "last_checked": "2026-11-08",
- "checked_label": "NDCP 2022 data, checked 2026-11-08",
+ "checked_label": "November 8, 2026",
  "sources": [
   "U.S. Department of Labor, Women's Bureau, National Database of Childcare Prices (county file 2008-2022; technical report September 2024)"
  ],
- "notes": "Weekly full-time median prices from state market rate surveys, standardized by the Women's Bureau contractor; prices are in the dollars of the study year and are not inflation-adjusted. Many 2022 values are estimates between survey years or filled in from state data; see the technical report. Cost as a share of income is BackPR's calculation: weekly price x 52 divided by the county's median family income (ACS, same year). A state's typical county is the median of its county medians, not weighted by population.",
+ "notes": "Weekly full-time median prices from state market rate surveys, standardized by the Women's Bureau contractor; prices are in the dollars of the study year and are not inflation-adjusted. Many 2022 values are estimates between survey years or filled in from state data; see the technical report. Cost as a share of income is BackPR's calculation: weekly price x 52 divided by the county's median family income (ACS, same year).",
  "states_with_data": 49,
  "states_total": 51,
  "national_typical_infant_center_weekly": 204.94,
  "national_typical_infant_center_share": 13.05,
  "counties_total": 2855,
  "name": "child-care-cost-by-county",
- "title": "Child care cost by county",
- "description": "Every county's median weekly child care prices by age and care type, with cost as a share of median family income.",
+ "title": "Childcare cost by county",
+ "description": "Median weekly childcare prices by age and care type for 2,855 counties, with cost as a share of median family income.",
  "page": "https://backpr.com/resources/child-care-cost-by-state",
  "columns": [
   "state_code",

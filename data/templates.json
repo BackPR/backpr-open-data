@@ -13,7 +13,7 @@
  "sources": [
   "Written by BackPR"
  ],
- "notes": "A list of BackPR's free templates, with links to each PDF and Word file. CC BY 4.0 covers this list; the templates themselves are free to use and change without credit. They're starting points to adapt, not legal advice. Have a lawyer review waivers and agreements.",
+ "notes": "A list of BackPR's free templates, with links to each PDF and Word file. The templates are free to use and change, without credit. They're starting points to adapt, not legal advice. Have a lawyer review waivers and agreements.",
  "records": [
   {
    "slug": "youth-program-registration-form",
@@ -25,6 +25,17 @@
    "spanish": true,
    "spanish_pdf_url": "https://backpr.com/media/templates/backpr-youth-program-registration-form-es.pdf",
    "spanish_word_url": "https://backpr.com/media/templates/backpr-youth-program-registration-form-es.docx"
+  },
+  {
+   "slug": "camp-registration-form",
+   "title": "Camp registration form",
+   "description": "A free summer camp registration form: camper and parent details, weeks attending, swim level, health and medications, pickup, permissions and payment.",
+   "page_url": "https://backpr.com/resources/templates/camp-registration-form",
+   "pdf_url": "https://backpr.com/media/templates/backpr-camp-registration-form.pdf",
+   "word_url": "https://backpr.com/media/templates/backpr-camp-registration-form.docx",
+   "spanish": false,
+   "spanish_pdf_url": null,
+   "spanish_word_url": null
   },
   {
    "slug": "authorized-pickup-form",

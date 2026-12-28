@@ -1,8 +1,8 @@
 {
  "name": "child-care-capacity-by-state",
- "title": "Licensed child care capacity by state: seats per 100 children",
- "description": "Licensed seats and programs in each state's public child care licensing data, compared with the number of children aged 0 to 12, plus staff-to-child ratios.",
- "version": "2026.11",
+ "title": "Licensed childcare capacity by state: seats per 100 children",
+ "description": "Licensed seats and programs in 21 states and DC, from their public childcare licensing data, compared with the number of children ages 0 to 12, plus staff-to-child ratios.",
+ "version": "2026.11.1",
  "snapshot": "2026-11-08",
  "license": "CC-BY-4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
@@ -12,18 +12,18 @@
   "name": "U.S. Census Bureau, Vintage 2024 population estimates by age (civilian), July 1, 2024",
   "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/state/asrh/sc-est2024-agesex-civ.csv"
  },
- "cite_as": "BackPR (2026). Licensed child care capacity by state: seats per 100 children (snapshot 2026-11-08). https://backpr.com/data/child-care-capacity-by-state.json. CC BY 4.0.",
+ "cite_as": "BackPR (2026). Licensed childcare capacity by state: seats per 100 children (snapshot 2026-11-08). https://backpr.com/data/child-care-capacity-by-state.json. CC BY 4.0.",
  "last_checked": "2026-11-08",
- "checked_label": "snapshot 2026-11-08",
+ "checked_label": "November 8, 2026",
  "sources": [
   "Each state's official child care licensing data, as listed per record",
   "U.S. Census Bureau, Vintage 2024 population estimates by age (civilian), July 1, 2024"
  ],
- "notes": "Seats are the licensed capacity each state publishes for licensed child care centers and school-age programs in its open data. Home-based family child care isn't included. Capacity is the most children a program may care for at once, not enrollment or open spots. Children are ages 0 to 12, from July 1, 2024 estimates; seats are from the snapshot date. States where fewer than 95% of listings publish a capacity have a minimum seat count and are left out of per-child figures, totals and scores. States without a statewide list with capacity have no per-child figure. Scores (0 to 100) rank a state against the other states with a per-child figure; for ratios, fewer children per adult scores higher.",
- "comparable_states": 15,
- "comparable_children_0_12": 25157676,
- "comparable_seats": 5091427,
- "comparable_seats_per_100_children": 20.2,
+ "notes": "Seats are the licensed capacity each state publishes for licensed childcare centers and school-age programs in its open data. Home-based family childcare isn't included. Capacity is the most children a program may care for at once, not enrollment or open spots. Child counts cover ages 0 to 12 and come from U.S. Census Bureau estimates for July 1, 2024. Seat counts are from November 8, 2026. If fewer than 95% of a state's listings give a capacity, the seat count we show is only a minimum, and the state is left out of per-child figures, totals and scores. States that don't publish a statewide list with capacity have no per-child figure. Michigan has no figure either, because the state's data shows the wrong capacity for many programs. The downloadable JSON file also scores each state from 0 to 100 against the other states with a per-child figure; for staff ratios, fewer children per adult means a higher score.",
+ "comparable_states": 14,
+ "comparable_children_0_12": 23684218,
+ "comparable_seats": 4854261,
+ "comparable_seats_per_100_children": 20.5,
  "records": [
   {
    "state_code": "AK",
@@ -41,6 +41,7 @@
    "ratio_4_year_olds": 10,
    "ratio_school_age": 18,
    "capacity_published": true,
+   "capacity_problem": null,
    "partial_area": "Anchorage only",
    "sources": [
     {
@@ -70,6 +71,7 @@
    "ratio_4_year_olds": 12,
    "ratio_school_age": 14,
    "capacity_published": true,
+   "capacity_problem": null,
    "partial_area": null,
    "sources": [
     {
@@ -82,11 +84,11 @@
    "finder_url": "https://backpr.com/find/california",
    "rules_url": "https://backpr.com/resources/states/california",
    "scores": {
-    "seats": 7,
-    "programs": 29,
-    "size": 14,
+    "seats": 8,
+    "programs": 31,
+    "size": 8,
     "ratio4": 46,
-    "ratioSchool": 79
+    "ratioSchool": 77
    }
   },
   {
@@ -105,6 +107,7 @@
    "ratio_4_year_olds": 12,
    "ratio_school_age": 15,
    "capacity_published": true,
+   "capacity_problem": null,
    "partial_area": null,
    "sources": [
     {
@@ -117,11 +120,11 @@
    "finder_url": "https://backpr.com/find/colorado",
    "rules_url": "https://backpr.com/resources/states/colorado",
    "scores": {
-    "seats": 79,
-    "programs": 86,
-    "size": 43,
+    "seats": 77,
+    "programs": 85,
+    "size": 38,
     "ratio4": 46,
-    "ratioSchool": 50
+    "ratioSchool": 46
    }
   },
   {
@@ -140,6 +143,7 @@
    "ratio_4_year_olds": 10,
    "ratio_school_age": 15,
    "capacity_published": false,
+   "capacity_problem": null,
    "partial_area": null,
    "sources": [
     {
@@ -169,6 +173,7 @@
    "ratio_4_year_olds": 12,
    "ratio_school_age": 15,
    "capacity_published": true,
+   "capacity_problem": null,
    "partial_area": null,
    "sources": [
     {
@@ -182,10 +187,10 @@
    "rules_url": "https://backpr.com/resources/states/delaware",
    "scores": {
     "seats": 100,
-    "programs": 93,
-    "size": 86,
+    "programs": 92,
+    "size": 85,
     "ratio4": 46,
-    "ratioSchool": 50
+    "ratioSchool": 46
    }
   },
   {
@@ -204,6 +209,7 @@
    "ratio_4_year_olds": 10,
    "ratio_school_age": 15,
    "capacity_published": true,
+   "capacity_problem": null,
    "partial_area": null,
    "sources": [
     {
@@ -216,11 +222,11 @@
    "finder_url": "https://backpr.com/find/district-of-columbia",
    "rules_url": "https://backpr.com/resources/states/district-of-columbia",
    "scores": {
-    "seats": 64,
-    "programs": 79,
-    "size": 36,
-    "ratio4": 82,
-    "ratioSchool": 50
+    "seats": 62,
+    "programs": 77,
+    "size": 31,
+    "ratio4": 81,
+    "ratioSchool": 46
    }
   },
   {
@@ -239,23 +245,24 @@
    "ratio_4_year_olds": 20,
    "ratio_school_age": 25,
    "capacity_published": true,
+   "capacity_problem": null,
    "partial_area": null,
    "sources": [
     {
      "key": "fl-dcf",
      "name": "Florida child care providers",
      "publisher": "Florida Department of Children and Families",
-     "url": "https://www.myflfamilies.com/services/child-family/child-care/child-care-providers-and-statistics"
+     "url": "https://www.myflfamilies.com/services/child-family/child-care/child-care-providers-and-staff/brochures-fact-sheets-and-reports/"
     }
    ],
    "finder_url": "https://backpr.com/find/florida",
    "rules_url": "https://backpr.com/resources/states/florida",
    "scores": {
-    "seats": 43,
-    "programs": 14,
-    "size": 93,
+    "seats": 38,
+    "programs": 15,
+    "size": 92,
     "ratio4": 0,
-    "ratioSchool": 7
+    "ratioSchool": 8
    }
   },
   {
@@ -274,6 +281,7 @@
    "ratio_4_year_olds": 14,
    "ratio_school_age": 15,
    "capacity_published": true,
+   "capacity_problem": null,
    "partial_area": null,
    "sources": [
     {
@@ -286,11 +294,11 @@
    "finder_url": "https://backpr.com/find/kentucky",
    "rules_url": "https://backpr.com/resources/states/kentucky",
    "scores": {
-    "seats": 57,
-    "programs": 36,
-    "size": 79,
-    "ratio4": 21,
-    "ratioSchool": 50
+    "seats": 54,
+    "programs": 38,
+    "size": 77,
+    "ratio4": 23,
+    "ratioSchool": 46
    }
   },
   {
@@ -309,6 +317,7 @@
    "ratio_4_year_olds": 10,
    "ratio_school_age": 15,
    "capacity_published": false,
+   "capacity_problem": null,
    "partial_area": null,
    "sources": [
     {
@@ -338,6 +347,7 @@
    "ratio_4_year_olds": 10,
    "ratio_school_age": 13,
    "capacity_published": true,
+   "capacity_problem": null,
    "partial_area": null,
    "sources": [
     {
@@ -350,11 +360,11 @@
    "finder_url": "https://backpr.com/find/massachusetts",
    "rules_url": "https://backpr.com/resources/states/massachusetts",
    "scores": {
-    "seats": 36,
-    "programs": 64,
-    "size": 21,
-    "ratio4": 82,
-    "ratioSchool": 89
+    "seats": 31,
+    "programs": 62,
+    "size": 15,
+    "ratio4": 81,
+    "ratioSchool": 88
    }
   },
   {
@@ -362,17 +372,18 @@
    "state": "Michigan",
    "slug": "michigan",
    "licensed_programs": 4545,
-   "programs_with_capacity": 4545,
-   "licensed_seats": 237166,
+   "programs_with_capacity": null,
+   "licensed_seats": null,
    "seats_are_minimum": false,
-   "capacity_coverage_pct": 100.0,
+   "capacity_coverage_pct": null,
    "children_0_12": 1473458,
-   "seats_per_100_children": 16.1,
-   "programs_per_10k_children": 30.8,
-   "avg_seats_per_program": 52,
+   "seats_per_100_children": null,
+   "programs_per_10k_children": null,
+   "avg_seats_per_program": null,
    "ratio_4_year_olds": 12,
    "ratio_school_age": 18,
    "capacity_published": true,
+   "capacity_problem": "The state's data shows the wrong capacity for many programs",
    "partial_area": null,
    "sources": [
     {
@@ -384,13 +395,7 @@
    ],
    "finder_url": "https://backpr.com/find/michigan",
    "rules_url": "https://backpr.com/resources/states/michigan",
-   "scores": {
-    "seats": 21,
-    "programs": 57,
-    "size": 7,
-    "ratio4": 46,
-    "ratioSchool": 21
-   }
+   "scores": null
   },
   {
    "state_code": "MN",
@@ -408,6 +413,7 @@
    "ratio_4_year_olds": 10,
    "ratio_school_age": 15,
    "capacity_published": false,
+   "capacity_problem": null,
    "partial_area": null,
    "sources": [
     {
@@ -437,6 +443,7 @@
    "ratio_4_year_olds": 12,
    "ratio_school_age": 15,
    "capacity_published": true,
+   "capacity_problem": null,
    "partial_area": null,
    "sources": [
     {
@@ -449,11 +456,11 @@
    "finder_url": "https://backpr.com/find/nebraska",
    "rules_url": "https://backpr.com/resources/states/nebraska",
    "scores": {
-    "seats": 86,
-    "programs": 71,
-    "size": 64,
+    "seats": 85,
+    "programs": 69,
+    "size": 62,
     "ratio4": 46,
-    "ratioSchool": 50
+    "ratioSchool": 46
    }
   },
   {
@@ -472,6 +479,7 @@
    "ratio_4_year_olds": 12,
    "ratio_school_age": 15,
    "capacity_published": true,
+   "capacity_problem": null,
    "partial_area": null,
    "sources": [
     {
@@ -484,11 +492,11 @@
    "finder_url": "https://backpr.com/find/new-jersey",
    "rules_url": "https://backpr.com/resources/states/new-jersey",
    "scores": {
-    "seats": 71,
-    "programs": 50,
-    "size": 71,
+    "seats": 69,
+    "programs": 54,
+    "size": 69,
     "ratio4": 46,
-    "ratioSchool": 50
+    "ratioSchool": 46
    }
   },
   {
@@ -507,6 +515,7 @@
    "ratio_4_year_olds": 8,
    "ratio_school_age": 10,
    "capacity_published": true,
+   "capacity_problem": null,
    "partial_area": null,
    "sources": [
     {
@@ -525,9 +534,9 @@
    "finder_url": "https://backpr.com/find/new-york",
    "rules_url": "https://backpr.com/resources/states/new-york",
    "scores": {
-    "seats": 50,
-    "programs": 43,
-    "size": 57,
+    "seats": 46,
+    "programs": 46,
+    "size": 54,
     "ratio4": 100,
     "ratioSchool": 100
    }
@@ -548,6 +557,7 @@
    "ratio_4_year_olds": 10,
    "ratio_school_age": 12,
    "capacity_published": true,
+   "capacity_problem": null,
    "partial_area": null,
    "sources": [
     {
@@ -577,6 +587,7 @@
    "ratio_4_year_olds": 13,
    "ratio_school_age": 20,
    "capacity_published": false,
+   "capacity_problem": null,
    "partial_area": null,
    "sources": [
     {
@@ -606,6 +617,7 @@
    "ratio_4_year_olds": 18,
    "ratio_school_age": 26,
    "capacity_published": true,
+   "capacity_problem": null,
    "partial_area": null,
    "sources": [
     {
@@ -618,10 +630,10 @@
    "finder_url": "https://backpr.com/find/texas",
    "rules_url": "https://backpr.com/resources/states/texas",
    "scores": {
-    "seats": 29,
-    "programs": 7,
+    "seats": 23,
+    "programs": 8,
     "size": 100,
-    "ratio4": 7,
+    "ratio4": 8,
     "ratioSchool": 0
    }
   },
@@ -641,6 +653,7 @@
    "ratio_4_year_olds": 15,
    "ratio_school_age": 20,
    "capacity_published": true,
+   "capacity_problem": null,
    "partial_area": null,
    "sources": [
     {
@@ -655,9 +668,9 @@
    "scores": {
     "seats": 0,
     "programs": 0,
-    "size": 50,
-    "ratio4": 14,
-    "ratioSchool": 14
+    "size": 46,
+    "ratio4": 15,
+    "ratioSchool": 15
    }
   },
   {
@@ -676,6 +689,7 @@
    "ratio_4_year_olds": 10,
    "ratio_school_age": 13,
    "capacity_published": true,
+   "capacity_problem": null,
    "partial_area": null,
    "sources": [
     {
@@ -688,11 +702,11 @@
    "finder_url": "https://backpr.com/find/vermont",
    "rules_url": "https://backpr.com/resources/states/vermont",
    "scores": {
-    "seats": 93,
+    "seats": 92,
     "programs": 100,
     "size": 0,
-    "ratio4": 82,
-    "ratioSchool": 89
+    "ratio4": 81,
+    "ratioSchool": 88
    }
   },
   {
@@ -711,6 +725,7 @@
    "ratio_4_year_olds": 10,
    "ratio_school_age": 18,
    "capacity_published": false,
+   "capacity_problem": null,
    "partial_area": null,
    "sources": [
     {
@@ -740,6 +755,7 @@
    "ratio_4_year_olds": 10,
    "ratio_school_age": 15,
    "capacity_published": true,
+   "capacity_problem": null,
    "partial_area": null,
    "sources": [
     {
@@ -752,11 +768,11 @@
    "finder_url": "https://backpr.com/find/washington",
    "rules_url": "https://backpr.com/resources/states/washington",
    "scores": {
-    "seats": 14,
-    "programs": 21,
-    "size": 29,
-    "ratio4": 82,
-    "ratioSchool": 50
+    "seats": 15,
+    "programs": 23,
+    "size": 23,
+    "ratio4": 81,
+    "ratioSchool": 46
    }
   }
  ]

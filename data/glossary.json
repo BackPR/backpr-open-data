@@ -1,0 +1,283 @@
+{
+ "name": "glossary",
+ "title": "Glossary: registration, payment and licensing terms for youth programs",
+ "description": "Plain definitions of the registration, payment and licensing terms youth program directors run into, from 501(c)(3) and ACH to staff ratios and waivers.",
+ "version": "2026.12",
+ "last_checked": "2026-12-23",
+ "license": "CC-BY-4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "publisher": "BackPR",
+ "page": "https://backpr.com/resources/glossary",
+ "checked_label": "December 23, 2026",
+ "cite_as": "BackPR (2026). Glossary: registration, payment and licensing terms for youth programs (version 2026.12, updated December 23, 2026). https://backpr.com/data/glossary.json. CC BY 4.0.",
+ "sources": [
+  "Written by BackPR"
+ ],
+ "notes": "General definitions, not legal, tax or accounting advice. last_checked is the day this file last changed.",
+ "records": [
+  {
+   "term": "501(c)(3)",
+   "slug": "501c3",
+   "definition": "The section of the US tax code for charitable nonprofit organizations. Donations to a 501(c)(3) are generally tax-deductible, and the organization doesn't pay federal income tax on its charitable work.",
+   "see_label": null,
+   "see_url": null,
+   "page_url": "https://backpr.com/resources/glossary#501c3"
+  },
+  {
+   "term": "IRS determination letter",
+   "slug": "irs-determination-letter",
+   "definition": "The letter the IRS sends when it recognizes an organization as tax-exempt, for example under section 501(c)(3). Vendors and funders often ask for a copy to confirm nonprofit status.",
+   "see_label": null,
+   "see_url": null,
+   "page_url": "https://backpr.com/resources/glossary#irs-determination-letter"
+  },
+  {
+   "term": "EIN (Employer Identification Number)",
+   "slug": "ein-employer-identification-number",
+   "definition": "A nine-digit number the IRS gives an organization, written like 12-3456789. It identifies the organization on tax forms and in the IRS's public records.",
+   "see_label": null,
+   "see_url": null,
+   "page_url": "https://backpr.com/resources/glossary#ein-employer-identification-number"
+  },
+  {
+   "term": "NTEE code",
+   "slug": "ntee-code",
+   "definition": "The National Taxonomy of Exempt Entities code the IRS uses to describe a nonprofit's main activity, such as O50 for youth development programs or N20 for camps.",
+   "see_label": null,
+   "see_url": null,
+   "page_url": "https://backpr.com/resources/glossary#ntee-code"
+  },
+  {
+   "term": "Online registration",
+   "slug": "online-registration",
+   "definition": "Signing up for a program on the web instead of on paper: choosing sessions, filling out forms and usually paying in the same checkout.",
+   "see_label": null,
+   "see_url": null,
+   "page_url": "https://backpr.com/resources/glossary#online-registration"
+  },
+  {
+   "term": "Registration software",
+   "slug": "registration-software",
+   "definition": "Software that runs a program's sign-ups: program listings, forms, payments, waitlists, rosters and messages to families.",
+   "see_label": null,
+   "see_url": null,
+   "page_url": "https://backpr.com/resources/glossary#registration-software"
+  },
+  {
+   "term": "Deposit",
+   "slug": "deposit",
+   "definition": "A partial payment made at registration to hold a spot, with the rest paid later.",
+   "see_label": null,
+   "see_url": null,
+   "page_url": "https://backpr.com/resources/glossary#deposit"
+  },
+  {
+   "term": "Payment plan",
+   "slug": "payment-plan",
+   "definition": "An agreement to pay the balance in several installments on set dates instead of all at once.",
+   "see_label": null,
+   "see_url": null,
+   "page_url": "https://backpr.com/resources/glossary#payment-plan"
+  },
+  {
+   "term": "Installment",
+   "slug": "installment",
+   "definition": "One of the scheduled payments in a payment plan.",
+   "see_label": null,
+   "see_url": null,
+   "page_url": "https://backpr.com/resources/glossary#installment"
+  },
+  {
+   "term": "Autopay",
+   "slug": "autopay",
+   "definition": "Charging a saved card or bank account automatically on each due date, so families don't have to remember to pay.",
+   "see_label": null,
+   "see_url": null,
+   "page_url": "https://backpr.com/resources/glossary#autopay"
+  },
+  {
+   "term": "Card processing fee",
+   "slug": "card-processing-fee",
+   "definition": "What a payment processor charges to handle a card payment, usually a percentage of the amount plus a small fixed fee.",
+   "see_label": null,
+   "see_url": null,
+   "page_url": "https://backpr.com/resources/glossary#card-processing-fee"
+  },
+  {
+   "term": "Payment processor",
+   "slug": "payment-processor",
+   "definition": "The company that moves card and bank payments from families to your bank account, such as Stripe or Square.",
+   "see_label": null,
+   "see_url": null,
+   "page_url": "https://backpr.com/resources/glossary#payment-processor"
+  },
+  {
+   "term": "Surcharge",
+   "slug": "surcharge",
+   "definition": "An extra amount added to a card payment to cover processing costs. Rules on surcharges differ by state and card network.",
+   "see_label": null,
+   "see_url": null,
+   "page_url": "https://backpr.com/resources/glossary#surcharge"
+  },
+  {
+   "term": "Convenience fee",
+   "slug": "convenience-fee",
+   "definition": "A flat fee for paying through an alternative channel, for example online when a program usually takes payments in person. Card networks limit when one is allowed.",
+   "see_label": null,
+   "see_url": null,
+   "page_url": "https://backpr.com/resources/glossary#convenience-fee"
+  },
+  {
+   "term": "ACH payment",
+   "slug": "ach-payment",
+   "definition": "A payment straight from a bank account through the US Automated Clearing House network. It usually costs less to process than a card payment but takes a few days to arrive.",
+   "see_label": null,
+   "see_url": null,
+   "page_url": "https://backpr.com/resources/glossary#ach-payment"
+  },
+  {
+   "term": "Chargeback",
+   "slug": "chargeback",
+   "definition": "When a cardholder disputes a payment with their bank and the money is pulled back from the organization while the dispute is decided. Processors often charge a fee for each one.",
+   "see_label": null,
+   "see_url": null,
+   "page_url": "https://backpr.com/resources/glossary#chargeback"
+  },
+  {
+   "term": "Refund policy",
+   "slug": "refund-policy",
+   "definition": "The written rules for when families get money back, how much, and how long it takes. Best published before registration opens.",
+   "see_label": null,
+   "see_url": null,
+   "page_url": "https://backpr.com/resources/glossary#refund-policy"
+  },
+  {
+   "term": "Sibling discount",
+   "slug": "sibling-discount",
+   "definition": "A lower price for the second child, and often each child after that, from the same family.",
+   "see_label": null,
+   "see_url": null,
+   "page_url": "https://backpr.com/resources/glossary#sibling-discount"
+  },
+  {
+   "term": "Early-bird pricing",
+   "slug": "early-bird-pricing",
+   "definition": "A lower price for families who register before a set date.",
+   "see_label": null,
+   "see_url": null,
+   "page_url": "https://backpr.com/resources/glossary#early-bird-pricing"
+  },
+  {
+   "term": "Sliding scale",
+   "slug": "sliding-scale",
+   "definition": "Prices that change with what a family can afford, often based on household income.",
+   "see_label": null,
+   "see_url": null,
+   "page_url": "https://backpr.com/resources/glossary#sliding-scale"
+  },
+  {
+   "term": "Scholarship",
+   "slug": "scholarship",
+   "definition": "A full or partial reduction in a program's price for a family that needs help paying.",
+   "see_label": null,
+   "see_url": null,
+   "page_url": "https://backpr.com/resources/glossary#scholarship"
+  },
+  {
+   "term": "Waitlist",
+   "slug": "waitlist",
+   "definition": "A list of families waiting for a spot in a full session. When a spot opens, it's offered to the next family on the list.",
+   "see_label": null,
+   "see_url": null,
+   "page_url": "https://backpr.com/resources/glossary#waitlist"
+  },
+  {
+   "term": "Waiver",
+   "slug": "waiver",
+   "definition": "A document a parent signs to accept a program's risks and rules. Programs often collect it with an e-signature at registration.",
+   "see_label": null,
+   "see_url": null,
+   "page_url": "https://backpr.com/resources/glossary#waiver"
+  },
+  {
+   "term": "Authorized pickup",
+   "slug": "authorized-pickup",
+   "definition": "The list of adults a parent allows to pick their child up. Staff check it at every pickup.",
+   "see_label": null,
+   "see_url": null,
+   "page_url": "https://backpr.com/resources/glossary#authorized-pickup"
+  },
+  {
+   "term": "Check-in and check-out",
+   "slug": "check-in-and-check-out",
+   "definition": "Recording when each child arrives and leaves, and who picked them up.",
+   "see_label": null,
+   "see_url": null,
+   "page_url": "https://backpr.com/resources/glossary#check-in-and-check-out"
+  },
+  {
+   "term": "Roster",
+   "slug": "roster",
+   "definition": "The list of children in a session or class, often with their allergies, pickup lists and emergency contacts.",
+   "see_label": null,
+   "see_url": null,
+   "page_url": "https://backpr.com/resources/glossary#roster"
+  },
+  {
+   "term": "Attendance hours",
+   "slug": "attendance-hours",
+   "definition": "The total hours each child attended. Many grant funders ask programs to report them.",
+   "see_label": null,
+   "see_url": null,
+   "page_url": "https://backpr.com/resources/glossary#attendance-hours"
+  },
+  {
+   "term": "Data export",
+   "slug": "data-export",
+   "definition": "Downloading your families, registrations and payments from a system, usually as a spreadsheet, so you can keep or move them.",
+   "see_label": null,
+   "see_url": null,
+   "page_url": "https://backpr.com/resources/glossary#data-export"
+  },
+  {
+   "term": "Staff-to-child ratio",
+   "slug": "staff-to-child-ratio",
+   "definition": "The most children one staff member may care for at a time, written as a ratio such as 1:15. States set it by age for licensed childcare centers, and younger children need more staff.",
+   "see_label": "Ratios by state",
+   "see_url": "https://backpr.com/resources/child-care-ratios-by-state",
+   "page_url": "https://backpr.com/resources/glossary#staff-to-child-ratio"
+  },
+  {
+   "term": "Maximum group size",
+   "slug": "maximum-group-size",
+   "definition": "The most children allowed in one group, however many staff are with them. Some states set it by age along with the staff-to-child ratio; others set no limit.",
+   "see_label": "Ratios and group sizes by state",
+   "see_url": "https://backpr.com/resources/child-care-ratios-by-state",
+   "page_url": "https://backpr.com/resources/glossary#maximum-group-size"
+  },
+  {
+   "term": "License-exempt program",
+   "slug": "license-exempt-program",
+   "definition": "A program allowed by state law to operate without a childcare license, such as some school-run programs, short sessions or single-skill classes. Each state has its own list of exemptions.",
+   "see_label": "Rules by state",
+   "see_url": "https://backpr.com/resources/states",
+   "page_url": "https://backpr.com/resources/glossary#license-exempt-program"
+  },
+  {
+   "term": "Mandated reporter",
+   "slug": "mandated-reporter",
+   "definition": "A person who is required by law to report suspected child abuse or neglect. In some states that's everyone. In others it's people in certain jobs, often including childcare and camp staff.",
+   "see_label": "Who must report, by state",
+   "see_url": "https://backpr.com/resources/mandated-reporter-laws-by-state",
+   "page_url": "https://backpr.com/resources/glossary#mandated-reporter"
+  },
+  {
+   "term": "PTA and PTO",
+   "slug": "pta-and-pto",
+   "definition": "Parent-teacher associations and parent-teacher organizations: school parent groups, usually nonprofits, that often run enrichment classes and events.",
+   "see_label": null,
+   "see_url": null,
+   "page_url": "https://backpr.com/resources/glossary#pta-and-pto"
+  }
+ ]
+}

@@ -1,19 +1,19 @@
 {
  "name": "registration-software-pricing-index",
  "title": "Registration software pricing index: what 56 platforms publish about price, fees and nonprofit terms",
- "description": "What registration, camp, childcare, class and sports software publishes about plan prices, nonprofit offers, fees passed on to families, card processing rates, contracts, onboarding fees and Spanish-language support. Each record has a short summary of what the platform publishes, a link to the source and the date we checked.",
- "version": "1.0",
- "last_checked": "2026-10",
+ "description": "What registration, camp, childcare, class, sports, form, fundraising, event and membership software companies publish about plan prices, nonprofit offers, fees passed on to families, card processing rates, contracts, onboarding fees and Spanish-language support. Each record has a short summary of what the platform publishes, a link to the source and the date we checked.",
+ "version": "1.1",
+ "last_checked": "2026-12",
  "license": "CC-BY-4.0",
  "license_url": "https://creativecommons.org/licenses/by/4.0/",
  "publisher": "BackPR",
  "page": "https://backpr.com/resources/registration-software-pricing",
- "checked_label": "October 2026",
- "cite_as": "BackPR (2026). Registration software pricing index: what 56 platforms publish about price, fees and nonprofit terms (version 1.0, checked October 2026). https://backpr.com/data/registration-software-pricing-index.json. CC BY 4.0.",
+ "checked_label": "October to December 2026",
+ "cite_as": "BackPR (2026). Registration software pricing index: what 56 platforms publish about price, fees and nonprofit terms (version 1.1, checked October to December 2026). https://backpr.com/data/registration-software-pricing-index.json. CC BY 4.0.",
  "sources": [
   "Each company's public pricing pages and terms, linked from its BackPR comparison page"
  ],
- "notes": "BackPR competes with the companies in this index, so we left BackPR out. A value of \"not published\" means we found nothing, not that the company doesn't offer it. CC BY 4.0 covers BackPR's compilation; quoted company text remains the company's. Companies in the index can send corrections to support@backpr.com. BackPR's State of Youth Programs 2026 report uses only the 48 registration and management platforms in this index and leaves out the form, fundraising, event and membership tools (categories \"forms\" and \"membership\").",
+ "notes": "BackPR competes with the companies in this index, so we left BackPR out. A value of \"not published\" means we found nothing, not that the company doesn't offer it. Despite the name, the \"published_wording\" columns are BackPR's short summaries, not always the company's exact words. Check the linked source before you quote a company. The checked_on date is per company: some were checked again after October 2026, so their entries can differ from BackPR's reports, which use the October 2026 version of this index. CC BY 4.0 covers BackPR's compilation; quoted company text remains the company's. Companies in the index can send corrections to support@backpr.com. BackPR's State of Youth Programs 2026 report uses only the 48 registration and management platforms in this index and leaves out the form, fundraising, event and membership tools (categories \"forms\" and \"membership\").",
  "records": [
   {
    "platform": "ActiveNet",
@@ -41,7 +41,7 @@
     "note": null
    },
    "contract_term": {
-    "value": "annual or longer, auto-renewing",
+    "value": "annual or longer",
     "published_wording": "Unless the order says otherwise, ACTIVE's recreation and membership terms run three years, renew for three years at a time, and need 12 months' written notice to end.",
     "note": "Published default in ACTIVE's terms; an order can set different terms."
    },
@@ -59,7 +59,7 @@
   {
    "platform": "Activity Messenger",
    "category": "all-in-one",
-   "checked_on": "October 10, 2026",
+   "checked_on": "November 12, 2026",
    "comparison_page": "https://backpr.com/compare/activity-messenger",
    "plan_prices": {
     "value": "yes",
@@ -73,12 +73,12 @@
    },
    "fees_added_for_families": {
     "value": "optional for the program",
-    "published_wording": "Organizations may add an optional card convenience fee to invoices.",
+    "published_wording": "Organizations may add their own optional fees to invoices, such as a card convenience fee, a bank-debit fee or a service fee.",
     "note": null
    },
    "card_rates_published": {
     "value": "yes",
-    "published_wording": "Standard and Pro: cards 2.9% + $0.30, pre-authorized debits 1% + $0.40, plus a 1% Activity Messenger service fee.",
+    "published_wording": "Standard and Pro: cards 2.9% + $0.30, pre-authorized bank debits 1% + $0.40, plus a 1% Activity Messenger service fee. Enterprise also lists the 1% service fee, with custom processing rates.",
     "note": "Light plan rates not stated."
    },
    "contract_term": {
@@ -88,7 +88,7 @@
    },
    "onboarding_and_import": {
     "value": "free/included",
-    "published_wording": "Onboarding calls and data migration included on Standard and Pro.",
+    "published_wording": "Data migration included on Standard and Pro, with 4 onboarding calls on Standard and 6 on Pro; custom on Enterprise.",
     "note": "Light plan not stated."
    },
    "spanish_for_families": {
@@ -100,7 +100,7 @@
   {
    "platform": "Amilia SmartRec",
    "category": "all-in-one",
-   "checked_on": "October 10, 2026",
+   "checked_on": "October 10 and December 19, 2026",
    "comparison_page": "https://backpr.com/compare/amilia",
    "plan_prices": {
     "value": "yes",
@@ -113,9 +113,9 @@
     "note": "Special nonprofit rates, amount not published."
    },
    "fees_added_for_families": {
-    "value": "not published",
-    "published_wording": null,
-    "note": "No family-fees row in this entry; nothing to quote. The 1% service fee on invoice items is part of the organization's pricing; the row doesn't say it is passed to families."
+    "value": "optional for the program",
+    "published_wording": "Organizations can add their own service fee to invoices and, where the law allows, card surcharges.",
+    "note": "Amilia's own 1% service fee on invoice items is billed to the organization."
    },
    "card_rates_published": {
     "value": "yes",
@@ -123,7 +123,7 @@
     "note": null
    },
    "contract_term": {
-    "value": "annual or longer, auto-renewing",
+    "value": "annual or longer",
     "published_wording": "The default term is 24 months, then it renews yearly.",
     "note": null
    },
@@ -135,7 +135,7 @@
    "spanish_for_families": {
     "value": "no",
     "published_wording": "English and French.",
-    "note": "Row lists English and French only."
+    "note": null
    }
   },
   {
@@ -156,17 +156,17 @@
    "fees_added_for_families": {
     "value": "not published",
     "published_wording": null,
-    "note": "No family-fees row in this entry; nothing to quote. Whether the per-registration charge can be passed to registrants isn't stated."
+    "note": "It isn't stated whether the per-registration charge can be passed on to registrants."
    },
    "card_rates_published": {
     "value": "no",
-    "published_wording": null,
-    "note": "No payment-fee row in this entry; nothing to quote. The $1.07–$2.39 per-registration charge is a software fee, not a processing rate."
+    "published_wording": "Set by the payment gateway you connect: Stripe, PayPal, Windcave or Authorize.net.",
+    "note": "The $1.07 to $2.39 charge per registration is a software fee, not a processing rate."
    },
    "contract_term": {
-    "value": "not published",
-    "published_wording": null,
-    "note": "No contract row in this entry; nothing to quote."
+    "value": "month-to-month or cancel anytime",
+    "published_wording": "Monthly or annual. Monthly plans need 30 days' written notice to cancel. Annual plans are paid up front and renew unless canceled 30 days ahead.",
+    "note": null
    },
    "onboarding_and_import": {
     "value": "paid",
@@ -176,7 +176,7 @@
    "spanish_for_families": {
     "value": "no",
     "published_wording": "English.",
-    "note": "Row lists English only."
+    "note": null
    }
   },
   {
@@ -264,7 +264,7 @@
   {
    "platform": "CampBrain",
    "category": "camps",
-   "checked_on": "October 10, 2026",
+   "checked_on": "October 10 and December 16, 2026",
    "comparison_page": "https://backpr.com/compare/campbrain",
    "plan_prices": {
     "value": "no",
@@ -346,7 +346,7 @@
   {
    "platform": "Campminder",
    "category": "camps",
-   "checked_on": "October 10, 2026",
+   "checked_on": "October 10 and December 16, 2026",
    "comparison_page": "https://backpr.com/compare/campminder",
    "plan_prices": {
     "value": "no",
@@ -359,24 +359,24 @@
     "note": null
    },
    "fees_added_for_families": {
-    "value": "not published",
-    "published_wording": null,
-    "note": "No family-fees row in this entry; nothing to quote. A separate row says Deluxe camps can offer parents a paid Photo Season Pass ($10–$50 per household per season); that's an optional product, not a checkout fee."
+    "value": "optional for the program",
+    "published_wording": "Camps can add a credit card surcharge where card network rules and the law allow.",
+    "note": "Camps on the Deluxe plan can offer parents a paid photo pass, which is an optional product, not a checkout fee."
    },
    "card_rates_published": {
     "value": "no",
     "published_wording": null,
-    "note": "No payment-fee row in this entry; nothing to quote."
+    "note": null
    },
    "contract_term": {
-    "value": "not published",
-    "published_wording": null,
-    "note": "No contract row in this entry; nothing to quote."
+    "value": "annual or longer",
+    "published_wording": "One-year initial term that renews yearly unless either side gives written notice at least 90 days ahead, under its license agreement effective December 15, 2026.",
+    "note": null
    },
    "onboarding_and_import": {
     "value": "not published",
     "published_wording": null,
-    "note": "No onboarding row in this entry; nothing to quote."
+    "note": null
    },
    "spanish_for_families": {
     "value": "no",
@@ -451,7 +451,7 @@
     "note": null
    },
    "contract_term": {
-    "value": "annual or longer, auto-renewing",
+    "value": "annual or longer",
     "published_wording": "Each purchase includes a one-year maintenance and support subscription that renews yearly.",
     "note": "Full terms not published."
    },
@@ -492,9 +492,9 @@
     "note": null
    },
    "contract_term": {
-    "value": "annual or longer, auto-renewing",
-    "published_wording": "Its current offer for new customers requires an annual agreement.",
-    "note": "Full terms not published; auto-renewal not stated."
+    "value": "annual or longer",
+    "published_wording": "Full terms not published. Its offer for new customers through December 31, 2026 requires an annual agreement.",
+    "note": null
    },
    "onboarding_and_import": {
     "value": "paid",
@@ -574,9 +574,9 @@
     "note": null
    },
    "contract_term": {
-    "value": "annual or longer, auto-renewing",
+    "value": "annual or longer",
     "published_wording": "Billed annually or every two years (up to 20% off two-year plans). Cancellation terms not published.",
-    "note": "Annual or two-year terms; auto-renewal not stated."
+    "note": "It isn't stated whether the terms renew automatically."
    },
    "onboarding_and_import": {
     "value": "not published",
@@ -602,7 +602,7 @@
    "nonprofit_offer": {
     "value": "other",
     "published_wording": "Discounted rates on any plan for 501(c)(3) organizations that aren't educational or governmental, by request to support. Discount amount not published.",
-    "note": "A discount on request, amount not published (treated as 'special rates unpublished')."
+    "note": "A discount on request; the amount isn't published."
    },
    "fees_added_for_families": {
     "value": "optional for the program",
@@ -756,17 +756,17 @@
   {
    "platform": "Enrollsy",
    "category": "all-in-one",
-   "checked_on": "October 10, 2026",
+   "checked_on": "December 19, 2026",
    "comparison_page": "https://backpr.com/compare/enrollsy",
    "plan_prices": {
     "value": "yes",
-    "published_wording": "Starter $159, Professional $289, Enterprise $599 per month per location billed monthly, or $129, $239, $479 billed yearly, plus an implementation fee.",
+    "published_wording": "Per location: Starter $159, Pro $289 or Enterprise $599 a month billed monthly, or $129, $239 or $479 a month billed yearly. Flex: $500 one time per location, credited toward a 1% fee on the payments you collect, with no monthly subscription.",
     "note": null
    },
    "nonprofit_offer": {
-    "value": "other",
-    "published_wording": "nonprofits get one additional admin user free.",
-    "note": "No discount on plan prices; one extra admin user free."
+    "value": "none published",
+    "published_wording": "No published nonprofit discount on plan prices.",
+    "note": null
    },
    "fees_added_for_families": {
     "value": "optional for the program",
@@ -775,22 +775,22 @@
    },
    "card_rates_published": {
     "value": "yes",
-    "published_wording": "EnrollsyPay cards 2.8% + 5¢; ACH $1.15 per transaction; plus monthly processor fees.",
-    "note": "Monthly processor fee amount not stated."
+    "published_wording": "No percentage fee on Starter, Pro or Enterprise; 1% of the payments you collect on Flex. EnrollsyPay cards 2.8% + 5¢, plus a 25¢ gateway fee per transaction; ACH $1.15 per transaction; plus monthly processor fees.",
+    "note": null
    },
    "contract_term": {
-    "value": "annual or longer, auto-renewing",
-    "published_wording": "12-month commitment, then month-to-month with 30 days' notice.",
-    "note": "12-month minimum, then month-to-month; not an annual auto-renewal."
+    "value": "annual or longer",
+    "published_wording": "One-year minimum commitment on every plan, even when paid monthly. After the first year, you can cancel and get a prorated refund for unused time. 14-day money-back guarantee.",
+    "note": null
    },
    "onboarding_and_import": {
-    "value": "paid",
-    "published_wording": "Every plan adds an implementation fee that varies by needs (amount not published).",
+    "value": "not published",
+    "published_wording": "No Enrollsy setup fee is listed on its pricing page or FAQ. Its ACH processor, ACHQ, charges $49 once. Data import terms aren't published.",
     "note": null
    },
    "spanish_for_families": {
-    "value": "not published",
-    "published_wording": "Not published.",
+    "value": "partial",
+    "published_wording": "Enrollsy translates messages into Spanish and other languages. Whether registration screens are in Spanish isn't published.",
     "note": null
    }
   },
@@ -802,7 +802,7 @@
    "plan_prices": {
     "value": "yes",
     "published_wording": "Paid tickets carry per-ticket fees. Optional Premium subscription: $69 a month or $708 a year in the US.",
-    "note": "Per-ticket fees are published in the payment-fees row."
+    "note": null
    },
    "nonprofit_offer": {
     "value": "none published",
@@ -838,36 +838,36 @@
   {
    "platform": "FunJoin",
    "category": "camps",
-   "checked_on": "October 10, 2026",
+   "checked_on": "December 22, 2026",
    "comparison_page": "https://backpr.com/compare/funjoin",
    "plan_prices": {
-    "value": "no",
-    "published_wording": "Not published; quote-based. Its pricing page is password-protected.",
+    "value": "yes",
+    "published_wording": "Businesses: Superstar $199, Evergreen $395 or Scaling $695 every 28 days (13 payments a year), or $2,100, $4,188 or $7,788 a year. Enterprise is priced by quote.",
     "note": null
    },
    "nonprofit_offer": {
-    "value": "none published",
-    "published_wording": "No published nonprofit pricing. FunJoin mentions a free tier that organizations apply for; its terms aren't published.",
-    "note": "The free tier by application isn't nonprofit-specific and its terms aren't published."
+    "value": "other",
+    "published_wording": "Nonprofits pay $199, $395 or $695 a month, plus $3, $2 or $1 per scheduled session. FunJoin takes no percentage of their payments. Some philanthropic nonprofits get $100 a month off the two higher plans.",
+    "note": null
    },
    "fees_added_for_families": {
     "value": "optional for the program",
-    "published_wording": "Organizations can turn on their own payment fee and may run a card surcharge program.",
+    "published_wording": "Businesses can choose to pass FunJoin's fee, card processing fees or both on to families at checkout.",
     "note": null
    },
    "card_rates_published": {
-    "value": "no",
-    "published_wording": "Card payments run through Stripe; FunJoin's rates aren't published.",
+    "value": "partial",
+    "published_wording": "Businesses pay FunJoin 3% (Superstar), 2% (Evergreen) or 1% (Scaling) of what families pay through it, plus the card processor's fee, which FunJoin puts at typically 2.9%. Payments run through Stripe.",
     "note": null
    },
    "contract_term": {
-    "value": "annual or longer, auto-renewing",
-    "published_wording": "One-year term that renews yearly unless either side gives 90 days' written notice.",
-    "note": null
+    "value": "month-to-month or cancel anytime",
+    "published_wording": "Its pricing page offers monthly plans you can cancel with 28 days' notice, and yearly plans that renew unless you cancel 28 days ahead.",
+    "note": "Its license agreement, dated December 2024, describes a one-year term with 90 days' notice. Ask FunJoin which applies."
    },
    "onboarding_and_import": {
     "value": "paid",
-    "published_wording": "One-time setup fee (amount not published) that excludes data import. Data import services start at $495.",
+    "published_wording": "One-time $595 setup fee, waived if you sign up right after your demo, prepay for several years or, for businesses, join within 7 days of starting a free trial. Guided onboarding is optional, from $995 for 4 sessions. Data import help is arranged case by case.",
     "note": null
    },
    "spanish_for_families": {
@@ -894,7 +894,7 @@
    "fees_added_for_families": {
     "value": "optional for the program",
     "published_wording": "With tips on, checkout asks payers for an optional tip to Givebutter and shows processing fees they can choose to cover; they can change or remove the tip. With tips off, the organization can require payers to cover fees, make it optional, or absorb them.",
-    "note": "The organization picks tips on (payers see an optional, removable tip to Givebutter) or tips off (organization decides on fees). The row doesn't say which is the default, so not classed as 'added by default'."
+    "note": "The organization turns tips on or off. With tips on, payers see an optional tip to Givebutter that they can remove. With tips off, the organization decides who pays the fees."
    },
    "card_rates_published": {
     "value": "yes",
@@ -976,7 +976,7 @@
    "fees_added_for_families": {
     "value": "optional for the program",
     "published_wording": "GotSport's software fee can be charged to families at checkout; it's shown before payment and isn't refunded",
-    "note": "Row doesn't say whether charging the software fee to families is the default or the club's choice; clubs can also add a percentage fee to recover card costs."
+    "note": "It isn't stated whether charging the software fee to families is the default or the club's choice. Clubs can also add a percentage fee to recover card costs."
    },
    "card_rates_published": {
     "value": "no",
@@ -1043,7 +1043,7 @@
   {
    "platform": "iClassPro",
    "category": "classes-studios",
-   "checked_on": "October 10, 2026",
+   "checked_on": "October 10 and December 22, 2026",
    "comparison_page": "https://backpr.com/compare/iclasspro",
    "plan_prices": {
     "value": "yes",
@@ -1062,7 +1062,7 @@
    },
    "card_rates_published": {
     "value": "yes",
-    "published_wording": "US accounts use iClassPro Payment Services: 2.9% + $0.50 on Visa, Mastercard and Discover, 3.5% + $0.50 on Amex, 1% eCheck, plus a $10 monthly gateway fee.",
+    "published_wording": "US accounts use iClassPro Payment Services: 2.9% + $0.50 on Visa, Mastercard and Discover, 3.5% + $0.50 on Amex and 1% on eCheck, plus a $10 monthly gateway fee and a $10 monthly eCheck fee.",
     "note": null
    },
    "contract_term": {
@@ -1140,7 +1140,7 @@
    "fees_added_for_families": {
     "value": "none",
     "published_wording": "None added by Jotform.",
-    "note": "Row doesn't say whether organizations can add their own fee."
+    "note": "It isn't stated whether organizations can add their own fee."
    },
    "card_rates_published": {
     "value": "yes",
@@ -1184,9 +1184,9 @@
     "note": null
    },
    "card_rates_published": {
-    "value": "no",
-    "published_wording": null,
-    "note": "No payment-fee row in this entry; nothing to quote. Card processing rates are not stated, so conservatively 'no'."
+    "value": "partial",
+    "published_wording": "Set by the processor you connect: Stripe, PayPal, Authorize.net, Worldline or Jumbula Pay. Its pricing FAQ gives Stripe's standard 2.9% + 30¢ as an example. Jumbula Pay's rates aren't published.",
+    "note": null
    },
    "contract_term": {
     "value": "month-to-month or cancel anytime",
@@ -1221,7 +1221,7 @@
    },
    "fees_added_for_families": {
     "value": "optional for the program",
-    "published_wording": "Centers can pass card processing fees to families as a surcharge, figured as a percentage of the payment; debit cards are charged the same way.",
+    "published_wording": "Centers can pass card processing fees to families as a surcharge, figured as a percentage of the payment.",
     "note": null
    },
    "card_rates_published": {
@@ -1230,7 +1230,7 @@
     "note": null
    },
    "contract_term": {
-    "value": "annual or longer, auto-renewing",
+    "value": "annual or longer",
     "published_wording": "Agreements then renew automatically for one-year terms unless canceled 90 days before the term ends",
     "note": "First term is set in each order form."
    },
@@ -1248,7 +1248,7 @@
   {
    "platform": "LeagueApps",
    "category": "sports",
-   "checked_on": "October 19, 2026",
+   "checked_on": "October 19 and December 22, 2026",
    "comparison_page": "https://backpr.com/compare/leagueapps",
    "plan_prices": {
     "value": "no",
@@ -1258,7 +1258,7 @@
    "nonprofit_offer": {
     "value": "other",
     "published_wording": "Discounted rates for nonprofits that provide 501(c)(3) documentation. The rates aren't published.",
-    "note": "A discount, amount not published (treated as 'special rates unpublished')."
+    "note": null
    },
    "fees_added_for_families": {
     "value": "optional for the program",
@@ -1435,7 +1435,7 @@
     "note": null
    },
    "contract_term": {
-    "value": "annual or longer, auto-renewing",
+    "value": "annual or longer",
     "published_wording": "If the order form doesn't set a term, it's one year and renews automatically a year at a time unless you give written notice 30 days before renewal.",
     "note": "Term is set in each order form; one year, auto-renewing, is the published default."
    },
@@ -1504,7 +1504,7 @@
    "nonprofit_offer": {
     "value": "other",
     "published_wording": "Pike13 offers nonprofits a discount through its sales team; the amount isn't published.",
-    "note": "A discount, amount not published (treated as 'special rates unpublished')."
+    "note": null
    },
    "fees_added_for_families": {
     "value": "optional for the program",
@@ -1517,7 +1517,7 @@
     "note": null
    },
    "contract_term": {
-    "value": "annual or longer, auto-renewing",
+    "value": "annual or longer",
     "published_wording": "subscriptions are annual contracts that renew automatically.",
     "note": null
    },
@@ -1617,7 +1617,7 @@
   {
    "platform": "PlayMetrics",
    "category": "sports",
-   "checked_on": "October 19, 2026",
+   "checked_on": "October 19 and December 22, 2026",
    "comparison_page": "https://backpr.com/compare/playmetrics",
    "plan_prices": {
     "value": "no",
@@ -1640,7 +1640,7 @@
     "note": null
    },
    "contract_term": {
-    "value": "annual or longer, auto-renewing",
+    "value": "annual or longer",
     "published_wording": "Initial term set in each order form; it renews automatically unless either side gives written notice 30 days before the term ends. Fees are generally annual or multi-year commitments paid in advance",
     "note": "Term set per order form; generally annual or multi-year and auto-renewing."
    },
@@ -1677,7 +1677,7 @@
    },
    "card_rates_published": {
     "value": "no",
-    "published_wording": "Rates not published.",
+    "published_wording": "No standard rates published; an example in its help center uses 2.70% + $0.30 for cards.",
     "note": null
    },
    "contract_term": {
@@ -1722,7 +1722,7 @@
     "note": null
    },
    "contract_term": {
-    "value": "annual or longer, auto-renewing",
+    "value": "annual or longer",
     "published_wording": "1-, 2- or 3-year contracts; ending early means paying the rest of the contract. Standard terms run 36 months unless the order form says otherwise and renew for the same length",
     "note": null
    },
@@ -1804,9 +1804,9 @@
     "note": null
    },
    "contract_term": {
-    "value": "annual or longer, auto-renewing",
+    "value": "annual or longer",
     "published_wording": "Yearly subscription. Cancel anytime by email from a site administrator, with no prorated or partial refund for the rest of the billing year.",
-    "note": "Yearly term; renewal is mentioned (price increases apply at renewal) but auto-renewal isn't stated. Can cancel anytime, with no refund for the rest of the year."
+    "note": "It isn't stated whether the subscription renews automatically."
    },
    "onboarding_and_import": {
     "value": "free/included",
@@ -1863,12 +1863,12 @@
   {
    "platform": "Regpack",
    "category": "all-in-one",
-   "checked_on": "October 10 and 11, 2026",
+   "checked_on": "October 10 and 11 and December 16, 2026",
    "comparison_page": "https://backpr.com/compare/regpack",
    "plan_prices": {
-    "value": "partial",
-    "published_wording": "A summary Regpack publishes for AI tools (llms.txt) gives about $400/mo for its small-business package or $600/mo for Mid-Market, billed yearly.",
-    "note": "Not on its pricing page; approximate figures from llms.txt plus a $3,000/yr admin license price from its help center."
+    "value": "yes",
+    "published_wording": "Growing: $400 a month. Expanding: $600 a month. Both are billed annually. Established is a custom quote.",
+    "note": null
    },
    "nonprofit_offer": {
     "value": "none published",
@@ -1877,23 +1877,23 @@
    },
    "fees_added_for_families": {
     "value": "not published",
-    "published_wording": "Purchase Protection, offered by default, for a fee families pay (around 3–5% of the activity cost, per a Regpack blog post).",
-    "note": "No 'fees added to what families pay' row. Purchase Protection is a family-paid protection product offered by default at checkout, not a service/processing fee; the row doesn't say whether it is pre-selected. Kept as 'not published' to be conservative; reclassify as 'added by default' if protection products should count."
+    "published_wording": "By default, families are offered Purchase Protection, an add-on that costs them about 3% to 5% of the activity cost, according to a Regpack blog post.",
+    "note": "It's a separate product, not a processing or service fee."
    },
    "card_rates_published": {
-    "value": "no",
-    "published_wording": null,
-    "note": "No payment-fee row in this entry; nothing to quote."
+    "value": "partial",
+    "published_wording": "Rates start \"as low as 1.5%\" and depend on volume; the fixed fee per transaction isn't published. American Express, Discover and Diners Club cards cost an extra 1.6% + $0.50.",
+    "note": null
    },
    "contract_term": {
-    "value": "annual or longer, auto-renewing",
+    "value": "annual or longer",
     "published_wording": "Annual terms that renew automatically.",
     "note": null
    },
    "onboarding_and_import": {
     "value": "not published",
-    "published_wording": "Included on the Mid-Market Plus tier.",
-    "note": "Only says data migration is included on one tier; onboarding cost on other tiers isn't stated."
+    "published_wording": "Support is included on the Established plan.",
+    "note": null
    },
    "spanish_for_families": {
     "value": "not published",
@@ -1904,7 +1904,7 @@
   {
    "platform": "Sawyer",
    "category": "all-in-one",
-   "checked_on": "October 10, 2026",
+   "checked_on": "October 10 and December 22, 2026",
    "comparison_page": "https://backpr.com/compare/sawyer",
    "plan_prices": {
     "value": "yes",
@@ -1922,9 +1922,9 @@
     "note": "Its pricing page says businesses can ask to absorb it."
    },
    "card_rates_published": {
-    "value": "no",
-    "published_wording": null,
-    "note": "No payment-fee row in this entry; nothing to quote. Only a 15–30% marketplace commission is stated, which is not a processing rate."
+    "value": "yes",
+    "published_wording": "3% + $0.30 per card transaction, from a Sawyer help article that covers US and Canadian accounts. ACH: 0.8% per payment, capped at $5, plus $1.50 for each new bank account.",
+    "note": "Separately, Sawyer's marketplace takes a commission of 15% to 30%."
    },
    "contract_term": {
     "value": "month-to-month or cancel anytime",
@@ -1934,12 +1934,12 @@
    "onboarding_and_import": {
     "value": "not published",
     "published_wording": null,
-    "note": "No onboarding row in this entry; nothing to quote. The strengths text mentions hands-on onboarding but no fee."
+    "note": null
    },
    "spanish_for_families": {
     "value": "no",
     "published_wording": "English.",
-    "note": "Row lists English only."
+    "note": null
    }
   },
   {
@@ -1986,7 +1986,7 @@
   {
    "platform": "SportsEngine",
    "category": "sports",
-   "checked_on": "October 19, 2026",
+   "checked_on": "October 19 and December 22, 2026",
    "comparison_page": "https://backpr.com/compare/sportsengine",
    "plan_prices": {
     "value": "yes",
@@ -2009,7 +2009,7 @@
     "note": "HQ rates are agreed per organization (help-center example 3.25% + $2.00); Motion's rate (1% + 2.9% + $0.30) is published."
    },
    "contract_term": {
-    "value": "annual or longer, auto-renewing",
+    "value": "annual or longer",
     "published_wording": "HQ Premium: cancel without penalty in the first 90 days; after that, a one-year contract from purchase.",
     "note": "Subscriptions renew automatically. Motion has no long-term contract."
    },
@@ -2050,7 +2050,7 @@
     "note": null
    },
    "contract_term": {
-    "value": "annual or longer, auto-renewing",
+    "value": "annual or longer",
     "published_wording": "After the initial term it renews for 12 months at a time unless either side gives written notice 30 days before the end",
     "note": "Initial term is set per agreement; some Stack services run month to month."
    },
@@ -2109,7 +2109,7 @@
   {
    "platform": "TeamLinkt",
    "category": "sports",
-   "checked_on": "October 19, 2026",
+   "checked_on": "October 19 and December 22, 2026",
    "comparison_page": "https://backpr.com/compare/teamlinkt",
    "plan_prices": {
     "value": "partial",
@@ -2150,11 +2150,11 @@
   {
    "platform": "TeamSnap",
    "category": "sports",
-   "checked_on": "October 19, 2026",
+   "checked_on": "October 19 and December 22, 2026",
    "comparison_page": "https://backpr.com/compare/teamsnap",
    "plan_prices": {
     "value": "partial",
-    "published_wording": "Clubs and leagues: custom pricing, with discounts for registration volume. Single teams: Free for teams of fewer than 15 players; Premium $10.83 and Ultra $13.75 a month billed yearly.",
+    "published_wording": "Clubs and leagues: custom pricing, with discounts for registration volume. Single teams: Free for teams of up to 15 players; Premium $10.83 and Ultra $13.75 a month billed yearly.",
     "note": "Club/league pricing is custom; only single-team plans are priced."
    },
    "nonprofit_offer": {
@@ -2173,7 +2173,7 @@
     "note": "Invoice payments are published at 3.25% + $1.50."
    },
    "contract_term": {
-    "value": "annual or longer, auto-renewing",
+    "value": "annual or longer",
     "published_wording": "Club and league subscriptions run on annual terms, renew automatically",
     "note": "Single-team plans renew monthly or yearly and can be canceled anytime."
    },
@@ -2191,11 +2191,11 @@
   {
    "platform": "UltraCamp",
    "category": "camps",
-   "checked_on": "October 10, 2026",
+   "checked_on": "October 10 and December 16, 2026",
    "comparison_page": "https://backpr.com/compare/ultracamp",
    "plan_prices": {
-    "value": "yes",
-    "published_wording": "Basic $275/month (500 people a year, then $6 each); Advanced $475/month (1,250, then $4); Enterprise $975/month (3,500, then $2).",
+    "value": "no",
+    "published_wording": "Not published; set in each camp's sales order form. Its pricing page showed monthly plans from $275 in October 2026 and no longer does.",
     "note": null
    },
    "nonprofit_offer": {
@@ -2214,7 +2214,7 @@
     "note": "Only the ACH rate ($0.25 + 1.25%) is published."
    },
    "contract_term": {
-    "value": "annual or longer, auto-renewing",
+    "value": "annual or longer",
     "published_wording": "One-year initial term that renews yearly",
     "note": null
    },

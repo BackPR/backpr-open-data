@@ -1,7 +1,7 @@
 {
  "name": "youth-nonprofits-by-state",
  "title": "Youth and community nonprofits by state: active 501(c)(3) organizations from IRS data",
- "description": "Counts of active 501(c)(3) youth development, amateur sports, PTA and PTO, recreation, camp and club, children's and youth services, arts education and childcare nonprofits in each state and DC, by group, including how many report under $50,000 in annual revenue. There are 171,592 nationally. The state rows total 171,286; the other 306 have no state on file or are in US territories, at military addresses or abroad.",
+ "description": "Counts of active 501(c)(3) youth development, amateur sports, PTA and PTO, recreation, camp and club, children's and youth services, arts education and childcare nonprofits in each state and DC, by group, including how many report under $50,000 in annual revenue or have no revenue amount on file. There are 171,592 nationally. The state rows total 171,286; the other 306 have no state on file or are in US territories, at military addresses or abroad.",
  "version": "1.0",
  "last_checked": "2026-09-08",
  "license": "CC-BY-4.0",
@@ -13,7 +13,7 @@
  "sources": [
   "IRS Exempt Organizations Business Master File, posted September 8, 2026"
  ],
- "notes": "Filter: Active 501(c)(3) organizations in the NTEE codes listed for each group. Group codes (NTEE, the IRS's activity codes for nonprofits): Amateur sports: N40, N6x, N7x; Youth development: all O codes; PTAs and PTOs: B94; Recreation, camps and clubs: N20, N30, N31, N50; Children's and youth services: P30; Arts education: A25; Childcare: P33. Each organization is counted once, by its main NTEE code. Some groups, such as amateur sports and arts education, include organizations that also serve adults. The \"under_50k\" column counts organizations that report annual revenue under $50,000 on their latest IRS filing or have no revenue amount on file.",
+ "notes": "Filter: Active 501(c)(3) organizations in the NTEE codes listed for each group. Group codes (NTEE, the IRS's activity codes for nonprofits): Amateur sports: N40, N6x, N7x; Youth development: all O codes; PTAs and PTOs: B94; Recreation, camps and clubs: N20, N30, N31, N50; Children's and youth services: P30; Arts education: A25; Childcare: P33. Each organization is counted once, by its main NTEE code. Some groups, such as amateur sports and arts education, include organizations that also serve adults. The under-$50,000 count (column \"under_50k\") includes organizations that report annual revenue under $50,000 on their latest IRS filing or have no revenue amount on file.",
  "groups": [
   {
    "key": "sports",

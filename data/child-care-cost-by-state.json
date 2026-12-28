@@ -1,7 +1,7 @@
 {
  "name": "child-care-cost-by-state",
- "title": "Child care cost by state and county: median weekly prices and share of family income",
- "description": "County median weekly child care prices for infants, toddlers, preschool and school-age children in centers and family child care homes, with cost as a share of median family income, from the U.S. Department of Labor Women's Bureau National Database of Childcare Prices.",
+ "title": "Childcare cost by state: median weekly prices and share of family income",
+ "description": "One record per state: the median of its counties' weekly childcare prices for infants, toddlers, preschool and school-age children in centers and family childcare homes, with cost as a share of median family income, from the U.S. Department of Labor Women's Bureau National Database of Childcare Prices (2022 for most states, the latest available year for the rest).",
  "version": "2022",
  "snapshot": "2026-11-08",
  "license": "CC-BY-4.0",
@@ -17,13 +17,13 @@
   "technical_report_date": "September 2024",
   "dataset_updated": "2025-12-09"
  },
- "cite_as": "BackPR (2026). Child care cost by state and county, from the U.S. Department of Labor Women's Bureau National Database of Childcare Prices (2022 data). https://backpr.com/data/child-care-cost-by-state.json. CC BY 4.0.",
+ "cite_as": "BackPR (2026). Childcare cost by state, from the U.S. Department of Labor Women's Bureau National Database of Childcare Prices (2022 data). https://backpr.com/data/child-care-cost-by-state.json. CC BY 4.0.",
  "last_checked": "2026-11-08",
- "checked_label": "NDCP 2022 data, checked 2026-11-08",
+ "checked_label": "November 8, 2026",
  "sources": [
   "U.S. Department of Labor, Women's Bureau, National Database of Childcare Prices (county file 2008-2022; technical report September 2024)"
  ],
- "notes": "Weekly full-time median prices from state market rate surveys, standardized by the Women's Bureau contractor; prices are in the dollars of the study year and are not inflation-adjusted. Many 2022 values are estimates between survey years or filled in from state data; see the technical report. Cost as a share of income is BackPR's calculation: weekly price x 52 divided by the county's median family income (ACS, same year). A state's typical county is the median of its county medians, not weighted by population.",
+ "notes": "Weekly full-time median prices from state market rate surveys, standardized by the Women's Bureau contractor; prices are in the dollars of the study year and are not inflation-adjusted. Many 2022 values are estimates between survey years or filled in from state data; see the technical report. Cost as a share of income is BackPR's calculation: weekly price x 52 divided by the county's median family income (ACS, same year). Each state's figure is the median of its county medians, not weighted by population.",
  "states_with_data": 49,
  "states_total": 51,
  "national_typical_infant_center_weekly": 204.94,
